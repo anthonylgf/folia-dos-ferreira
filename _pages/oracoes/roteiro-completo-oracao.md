@@ -1,6 +1,6 @@
 ---
-title: "Início da Reza"
-permalink: /oracoes/oracao-inicio-reza
+title: "Roteiro Completo - Orações/Ladainhas/Benditos"
+permalink: /oracoes/roteiro-completo-oracao
 excerpt: "Roteiro completo da reza da Folia de Reis dos Ferreira - benditos, ladainha, credo e orações rezados do início ao fim da cerimônia"
 last_modified_at: 2026-08-16T12:00:00-03:00
 author_profile: false
@@ -8,8 +8,6 @@ sidebar:
   title: "Conteúdos"
   nav: docs
 ---
-
-Segue abaixo o roteiro completo da reza, rezado do começo ao fim conforme a tradição da nossa folia. Cada trecho também está disponível como página individual na [lista de orações e ladainhas]({{ '/lista-oracoes' | relative_url }}).
 
 ## Bendito Antes da Reza
 
@@ -38,17 +36,103 @@ Foi nascido em Belém (bis).
 Adoremos Deus menino  
 Para todo sempre amém (bis).
 
-*Faça o sinal da cruz e o nome do Pai.*
+(*Faça o sinal da cruz e o nome do Pai.*)
 
-## Oferecimento e Comunhão Espiritual
+Aqui ajoelho Senhor, nesta mesa de afinar, minha alma se alegra, que rico manjar, 
+manjar tão delicado, foi para a mão do Senhor, alegre minha alma e consola meu espírito, 
+que aqui vou receber meu Senhor Jesus Cristo. Senhor meu, Jesus Cristo, Deus e homem verdadeiro,
 
-Aqui ajoelho Senhor, nesta mesa, de afinar minha alma se alegra, que rico manjar, manjar tão delicado, foi para a mão do Senhor, alegre minha alma e consola meu espírito, que aqui vou receber meu Senhor Jesus Cristo. Senhor meu, Jesus Cristo, Deus e homem verdadeiro,
-
-Amado Jesus, José, Joaquim, Ana e Maria, eu vos dou o meu coração, minha alma, minha alma. Assistimos de vós piedade na última agonia, salve Virgem dolorosa, amparo dos pecadores, daí-me pela vossa dor as dores de nossos pecados. Ó meu bom Jesus! Perdoai-nos e livrai-nos do fogo do inferno. Levai as almas todas para o céu e socorrei, principalmente, as que mais precisarem. Minha Virgem Santíssima, que vos permitais que viva e não morra em pecado mortal; pecado mortal não é de morrer, e a Virgem Santíssima nós é de valei.
+Amado Jesus, José, Joaquim, Ana e Maria, eu vos dou o meu coração, minha alma, minha alma. 
+Assistimos de vós piedade na última agonia, salve Virgem dolorosa, amparo dos pecadores, daí-me pela vossa dor as dores de nossos pecados.  
+Ó meu bom Jesus! Perdoai-nos e livrai-nos do fogo do inferno. Levai as almas todas para o céu e socorrei, principalmente, as que mais precisarem.  
+Minha Virgem Santíssima, que vos permitais que viva e não morra em pecado mortal; pecado mortal não é de morrer, e a Virgem Santíssima nós é de valei.
 
 ## Ladainha de Nossa Senhora em Latim
 
-*Veja a ladainha completa na página [Ladainha de Nossa Senhora em Latim]({{ '/oracoes/ladainha-nossa-senhora-latim' | relative_url }}).*
+Quire elezone  
+Cristo elezone  
+Quire elezone
+
+Cristo é Audinosso  
+Cristo zaldinoso  
+Pátria de seles, Deus
+
+Filho redentor em mãe de deus  
+Espírito em santo deus  
+Santa trinista olhos deus
+
+Santa Maria  
+Santa dejene em Christie  
+Santa virgon virgem
+
+Marta em Christie  
+Marta em divina Garcia  
+Marta em puríssima
+
+Marta em catissima  
+Marta em violata  
+Marta em termerata
+
+Marta era nabeles  
+Marta edimirabeles  
+Marta de boné conselho
+
+Marta criatórios  
+Marta em salvatório  
+Virgon prodentíssima
+
+Virgon veneranda  
+Virgon um pé de canda  
+Virgon o pote
+
+Virgon o ocleme  
+Virgon o fidele  
+Espelho da justíssima
+
+Sede em sapiência  
+Casa nossa estrela trissima  
+Vós espiritual
+
+Vós eronabeles  
+Vós ensina de vós cione  
+Rosa eramistica
+
+Torre em davinie  
+Torre em zebu  
+Dom me alizares
+
+Saule alizarca  
+Joana em ancele  
+A estrela matutina
+
+Saulo os enfermorios  
+Refúgio os pecatorios  
+Consolai seus afritorios
+
+Auxilio cristionorio  
+Rege no anjelorio  
+Rege na patriaclaro
+
+Rege no profetótio  
+Rege na postolorio  
+Rege no martiro
+
+Rege na confessora  
+Rege na virgem  
+Rege na santa roana
+
+Rege na sina da final concretra  
+Rege sacratíssimo meu rosário  
+Rege na imaculada conceicione  
+Rege na paz
+
+Senhor(a)... Socorrei aos pecadores, essa voz em seu louvores, mizererenobre.  
+Senhor(a)... recebeis com alegria essa voz em seu louvores, mizererenobre.  
+Agui no deus que tou em pecado do mundo, que tou em pecado do mundo, paz de nos dominé.  
+Agui no deus que tou em pecado do mundo, que tou em pecado do mundo, dominé.  
+Agui no deus que tou em pecado do mundo, que tou em pecado do mundo, mizererenobre.
+
+*(Se for necessário, rezar mais ladainha)*
 
 ## Bendito da Salve Rainha
 
@@ -59,9 +143,25 @@ Reza uma Salve Rainha (bis) pra Virgem da Conceição
 
 ## Salve Rainha
 
-Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos os degredados filhos de Eva. A vós suspiramos, gemendo e chorando, neste vale de lágrimas. Eia, pois, advogada nossa: esses vossos olhos misericordiosos a nós volvei, mostrai-nos Jesus, bendito fruto do vosso ventre, ó clemente, ó piedosa, ó doce e sempre Virgem Maria. Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém.
+Salve, Rainha, Mãe de misericórdia,  
+Vida, doçura e esperança nossa, salve!  
+A vós bradamos os degredados filhos de Eva.  
+A vós suspiramos, gemendo e chorando, neste vale de lágrimas.  
+Eia, pois, advogada nossa: esses vossos olhos misericordiosos a nós volvei,  
+Mostrai-nos Jesus,  
+Bendito fruto do vosso ventre,  
+Ó clemente, ó piedosa, ó doce e sempre Virgem Maria.  
+Rogai por nós, Santa Mãe de Deus,  
+Para que sejamos dignos das promessas de Cristo.  
+Amém.
+
+---
 
 **Oremos:** Infundi, Senhor, em vossa graça, a vossa alma, porque nós conhecemos, pela anunciação dos anjos, a encarnação de Jesus Cristo vosso filho, cheguemos, por sua paixão, morte e cruz, à glória da ressurreição. Pelo mesmo Cristo, Senhor nosso, amém. Amém, Jesus, rogai por nós, nosso Senhor (três Reis Magos), para que sejamos dignos das promessas de Cristo.
+
+*(Oferecimento da reza)*
+
+*(Bendito para beijar)*
 
 ## Bendito Louvado Seja
 
@@ -84,9 +184,10 @@ Senhor Deus, confesso-me que pequei, Senhor, misericórdia, misericórdia.
 
 Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração de Vos ter ofendido e merecido o Inferno; e proponho firmemente, ajudado com os auxílios de Vossa Divina Graça, emendar-me e nunca mais Vos tornar a ofender; e espero alcançar o perdão de minhas culpas por Vossa infinita misericórdia. Amém.
 
-## Creio em Deus-Pai
+## Oração do Credo
 
-Creio em Deus-Pai, todo poderoso, criador do céu e da terra, e em Jesus Cristo, seu único filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo, nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado, desceu à mansão dos mortos, ressuscitou ao terceiro dia, subiu aos céus, está sentado à direita de Deus Pai todo poderoso, de onde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na Santa Igreja Católica, na comunhão dos Santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém.
+Creio em Deus-Pai, todo poderoso, criador do céu e da terra, e em Jesus Cristo, seu único filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo, nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado, desceu à mansão dos mortos, ressuscitou ao terceiro dia, subiu aos céus, está sentado à direita de Deus Pai todo poderoso, de onde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na Santa Igreja Católica, na comunhão dos Santos, na remissão dos pecados, na ressurreição da carne, na vida eterna.  
+Amém.
 
 ## Deus Vos Salve
 
@@ -96,7 +197,8 @@ Deus vos salve. Esposa do Divino Espírito Santo!
 Deus vos salve. Templo e Sacrário da Santíssima Trindade!  
 Deus vos salve. Rainha soberana sobre todas as criaturas.
 
-Deus, adjutório meu, intentos, Domine. Deus, nos assistimos, glória ao Pai, ao Filho, e ao Espírito Santo, se puder, o princípio é, é de nunca sempre, e do século, sacrário, amém.
+Deus, adjutório meu, intentos, domine.  
+Deus, nos assistimos, glória ao Pai, ao Filho, e ao Espírito Santo, se puder, o princípio é, é de nunca sempre, e do século, sacrário, amém.
 
 Senhor Deus, pelas dores de nossa Mãe Maria Santíssima, Senhora Sant'Ana, Senhora das Neves, Senhora da Boa Vista, vos peço, Senhor, misericórdia, misericórdia.  
 Senhor Deus, pela sagrada morte e paixão, misericórdia, misericórdia.  
@@ -118,20 +220,21 @@ Aqui viemos todos de bom coração / lançai, meu Senhor, a vossa bênção (bis
 
 A benção de Deus onipotente, que vem sobre nós, Pai, do Filho, Espírito Santo, nos defende para sempre, amém, Jesus.
 
-Meu Jesus crucificado, filha da Virgem Maria, vós permitais que esta noite nós passe em paz, e amanhã por todo dia, vós permitais que nossa alma não pena. A Jesus, Ave Maria, Ave Maria concebida sem pecado original. Ave Maria, cheia de graça, o Senhor é convosco, bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém, Jesus, Maria, José.
+Meu Jesus crucificado, filha da Virgem Maria, vós permitais que esta noite nós passe em paz, e amanhã por todo dia, vós permitais que nossa alma não pena. A Jesus, Ave Maria, Ave Maria concebida sem pecado original.  
+
+Ave Maria, cheia de graça, o Senhor é convosco, bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém, Jesus, Maria, José.
 
 Glória seja ao Pai, glória seja ao Filho, glória seja ao Espírito Santo, seu amor também, que Ele é um só Deus em pessoas três, agora e sempre e sem fim, amém. Amém, amém, Jesus, por nós.
 
 ## Sinal da Cruz
 
 Pelo sinal da santa cruz...  
-Louvado seja Nosso Senhor Jesus Cristo, para sempre seja louvado Nossa Mãe Maria Santíssima.
+Louvado seja Nosso Senhor Jesus Cristo,  
+E para sempre seja louvads Nossa Mãe Maria Santíssima.
 
 ## Os Vivas
 
-*Momento de vivas e saudações cantadas em louvor ao Menino Jesus, a Nossa Senhora e aos Santos Reis.*
-
-## Bendito de São José
+### Bendito de São José
 
 São José que caminhou / junto à Virgem Maria / tanto ele caminhava de noite / como caminhava ao dia (bis)
 
@@ -149,7 +252,7 @@ Os anjos desceu do céu / pra visitar Maria / Maria rezava a noite / os anjos pr
 
 Ofereço este bendito / pro Senhor que está na cruz / entenção de São José / para sempre amém, Jesus (bis)
 
-## Bendito de São João
+### Bendito de São João
 
 Bendito é louvado seja / São João no seu altar / dizendo todos que viva / São João na glória está (bis)
 
@@ -167,7 +270,7 @@ Ajoelha, pecador / aos pés de São João Batista / mensageiro ele é de Deus / 
 
 Ofereço este bendito / para o Senhor que está na cruz / em tenção de João Batista / para sempre amém, Jesus (bis)
 
-## Benditos para Beijar
+### Benditos para Beijar
 
 Bendito é louvado seja (bis). Ô Menino Jesus é nascido (bis).  
 No ventre da Virgem Maria (bis). Nove meses Ele andava escondido (bis).
@@ -183,7 +286,7 @@ Os filhos de Deus, para vir beijar, primeiro beija os santos, depois o altar (bi
 **Canto**  
 Andorinha do deserto, saia à fora e venha ver / a riqueza da lapinha onde Cristo veio nascer, os três Reis Magos vêm cantando na lapinha de Belém visitar Menino Deus que Nossa Senhora tem (bis).
 
-## Bendito de Nossa Senhora Aparecida
+### Bendito de Nossa Senhora Aparecida
 
 Graças vós damos, Senhora, Virgem por Deus escolhida para a Mãe do Redentor, ô Senhora Aparecida (bis).
 
