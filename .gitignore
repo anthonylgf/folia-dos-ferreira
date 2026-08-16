@@ -16,3 +16,6 @@ _site
 # Claude
 .claude/worktrees/
 .claude/launch.json
+
+# Intellij
+.idea/*

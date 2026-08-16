@@ -2,7 +2,7 @@
 
 Site dedicado a preservar a história e as tradições da Folia de Reis da família Ferreira, localizada no distrito de São Joaquim, na cidade de Januária, Minas Gerais. Desde 1952 com muita devoção e tradição.
 
-O site apresenta a linha do tempo dos imperadores da folia, as tabelas (cânticos cerimoniais) utilizadas durante os festejos, e links para as redes sociais da comunidade.
+O site apresenta a linha do tempo dos imperadores da folia, as tabelas (cânticos cerimoniais) e as orações e ladainhas rezadas durante os festejos, e links para as redes sociais da comunidade.
 
 **Acesse o site:** [https://foliadereisdosferreiras.com.br](https://foliadereisdosferreiras.com.br)
 
@@ -133,7 +133,9 @@ folia-dos-ferreira/
 │   ├── contribuir.md        # Como contribuir com o projeto
 │   ├── linha-do-tempo.md    # Linha do tempo dos imperadores
 │   ├── lista-tabelas.md     # Índice das tabelas cerimoniais
-│   └── tabelas/             # Tabelas (cânticos) e versos utilizados na folia
+│   ├── tabelas/             # Tabelas (cânticos) e versos utilizados na folia
+│   ├── lista-oracoes.md     # Índice das orações e ladainhas
+│   └── oracoes/             # Orações, benditos e ladainhas rezados na folia
 ├── assets/
 │   └── images/              # Imagens e logos do site
 ├── index.html               # Página inicial

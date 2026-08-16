@@ -5,6 +5,8 @@ main:
     url: /linha-do-tempo
   - title: "Tabelas"
     url: /lista-tabelas
+  - title: "Orações"
+    url: /lista-oracoes
   - title: "Contribuir"
     url: /como-contribuir
 
@@ -52,6 +54,45 @@ docs:
         url: /tabelas/tabela-morador
       - title: "Versos - Saudar Moradores"
         url: /tabelas/versos-tabela-morador
+  - title: "Orações"
+    url: /lista-oracoes
+    children:
+      - title: "Início da Reza"
+        url: /oracoes/oracao-inicio-reza
+      - title: "Bendito Antes da Reza"
+        url: /oracoes/oracao-bendito-antes-reza
+      - title: "Oferecimento e Comunhão Espiritual"
+        url: /oracoes/oracao-oferecimento-comunhao
+      - title: "Ladainha de Nossa Senhora em Latim"
+        url: /oracoes/ladainha-nossa-senhora-latim
+      - title: "Bendito da Salve Rainha"
+        url: /oracoes/oracao-bendito-salve-rainha
+      - title: "Salve Rainha"
+        url: /oracoes/oracao-salve-rainha
+      - title: "Bendito Louvado Seja"
+        url: /oracoes/oracao-bendito-louvado-seja
+      - title: "Bendito do Senhor Deus"
+        url: /oracoes/oracao-bendito-senhor-deus
+      - title: "Ato de Contrição"
+        url: /oracoes/oracao-ato-contricao
+      - title: "Creio em Deus-Pai"
+        url: /oracoes/oracao-creio-deus-pai
+      - title: "Deus Vos Salve"
+        url: /oracoes/oracao-deus-vos-salve
+      - title: "Bendito da Benção Final"
+        url: /oracoes/oracao-bendito-bencao-final
+      - title: "Sinal da Cruz"
+        url: /oracoes/oracao-sinal-cruz
+      - title: "Bendito de São José"
+        url: /oracoes/oracao-bendito-sao-jose
+      - title: "Bendito de São João"
+        url: /oracoes/oracao-bendito-sao-joao
+      - title: "Benditos para Beijar"
+        url: /oracoes/oracao-benditos-para-beijar
+      - title: "Bendito de Nossa Senhora Aparecida"
+        url: /oracoes/oracao-bendito-nossa-senhora-aparecida
+      - title: "Entenções e Pedido de Oração"
+        url: /oracoes/entencoes-pedido-oracao
   - title: "Contribuir"
     children:
       - title: "Como contribuir para o projeto"
