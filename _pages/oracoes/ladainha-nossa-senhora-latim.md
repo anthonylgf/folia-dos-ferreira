@@ -9,8 +9,6 @@ sidebar:
   nav: docs
 ---
 
-A ladainha abaixo é transcrita exatamente como está escrita no material da nossa folia: em um "latim" transmitido de ouvido, de geração em geração, e não no latim litúrgico original. Essa forma faz parte da tradição oral da nossa família e por isso foi mantida como registrada, sem correções.
-
 Quire elezone  
 Cristo elezone  
 Quire elezone

@@ -54,11 +54,12 @@ docs:
         url: /tabelas/tabela-morador
       - title: "Versos - Saudar Moradores"
         url: /tabelas/versos-tabela-morador
-  - title: "Orações"
-    url: /lista-oracoes
+  - title: "Roteiro Completo"
     children:
-      - title: "Início da Reza"
-        url: /oracoes/oracao-inicio-reza
+      - title: "Roteiro - Todas Orações"
+        url: /oracoes/roteiro-completo-oracao
+  - title: "Orações e Benditos Individuais"
+    children:
       - title: "Bendito Antes da Reza"
         url: /oracoes/oracao-bendito-antes-reza
       - title: "Oferecimento e Comunhão Espiritual"
@@ -91,8 +92,10 @@ docs:
         url: /oracoes/oracao-benditos-para-beijar
       - title: "Bendito de Nossa Senhora Aparecida"
         url: /oracoes/oracao-bendito-nossa-senhora-aparecida
-      - title: "Entenções e Pedido de Oração"
-        url: /oracoes/entencoes-pedido-oracao
+  - title: "Intenções"
+    children:
+      - title: "Intenções e Pedido de Oração"
+        url: /oracoes/intencoes-pedido-oracao
   - title: "Contribuir"
     children:
       - title: "Como contribuir para o projeto"

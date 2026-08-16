@@ -9,6 +9,14 @@ sidebar:
   nav: docs
 ---
 
-Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos os degredados filhos de Eva. A vós suspiramos, gemendo e chorando, neste vale de lágrimas. Eia, pois, advogada nossa: esses vossos olhos misericordiosos a nós volvei, mostrai-nos Jesus, bendito fruto do vosso ventre, ó clemente, ó piedosa, ó doce e sempre Virgem Maria. Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém.
-
-**Oremos:** Infundi, Senhor, em vossa graça, a vossa alma, porque nós conhecemos, pela anunciação dos anjos, a encarnação de Jesus Cristo vosso filho, cheguemos, por sua paixão, morte e cruz, à glória da ressurreição. Pelo mesmo Cristo, Senhor nosso, amém. Amém, Jesus, rogai por nós, nosso Senhor (três Reis Magos), para que sejamos dignos das promessas de Cristo.
+Salve, Rainha, Mãe de misericórdia,  
+Vida, doçura e esperança nossa, salve!  
+A vós bradamos os degredados filhos de Eva.  
+A vós suspiramos, gemendo e chorando, neste vale de lágrimas.  
+Eia, pois, advogada nossa  
+Esses vossos olhos misericordiosos a nós volvei,  
+Mostrai-nos Jesus, bendito fruto do vosso ventre,  
+Ó clemente, ó piedosa, ó doce e sempre Virgem Maria.  
+Rogai por nós, Santa Mãe de Deus,  
+Para que sejamos dignos das promessas de Cristo.  
+Amém.

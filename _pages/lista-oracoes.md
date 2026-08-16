@@ -12,7 +12,7 @@ sidebar:
 Segue abaixo a lista de orações, benditos e ladainhas rezados por nossa folia. Essa lista está em constante evolução, então caso encontre algum problema ou queira adicionar alguma oração que está faltando, só seguir as instruções na aba de contribuições.
 
 Roteiro completo:
-  - [Início da Reza]({{ '/oracoes/oracao-inicio-reza' | relative_url }})
+  - [Roteiro completo de orações]({{ '/oracoes/roteiro-completo-oracao' | relative_url }})
 
 Orações individuais:
   - [Bendito Antes da Reza]({{ '/oracoes/oracao-bendito-antes-reza' | relative_url }})
