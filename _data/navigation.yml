@@ -92,8 +92,6 @@ docs:
         url: /oracoes/oracao-benditos-para-beijar
       - title: "Bendito de Nossa Senhora Aparecida"
         url: /oracoes/oracao-bendito-nossa-senhora-aparecida
-  - title: "Intenções"
-    children:
       - title: "Intenções e Pedido de Oração"
         url: /oracoes/intencoes-pedido-oracao
   - title: "Contribuir"
