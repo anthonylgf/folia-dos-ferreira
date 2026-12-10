@@ -134,8 +134,8 @@ folia-dos-ferreira/
 │   ├── linha-do-tempo.md    # Linha do tempo dos imperadores
 │   ├── lista-tabelas.md     # Índice das tabelas cerimoniais
 │   ├── tabelas/             # Tabelas (cânticos) e versos utilizados na folia
-│   ├── lista-oracoes.md     # Índice das orações e ladainhas
-│   └── oracoes/             # Orações, benditos e ladainhas rezados na folia
+│   ├── lista-oracoes.md     # Acesso ao roteiro completo de orações
+│   └── oracoes/             # Roteiro completo de orações, benditos e ladainhas
 ├── assets/
 │   └── images/              # Imagens e logos do site
 ├── index.html               # Página inicial
@@ -143,6 +143,14 @@ folia-dos-ferreira/
 ├── CNAME                    # Domínio customizado para GitHub Pages
 ├── Gemfile                  # Dependências Ruby
 ```
+
+---
+
+## Orações e livreto
+
+As orações, benditos e ladainhas estão reunidos apenas no roteiro completo, acessível pelo menu lateral e pela página de orações. O roteiro segue a sequência e a estrutura de títulos do livreto, sem páginas individuais de orações.
+
+A Salve Rainha inclui o trecho “e depois deste desterro” e o Oremos. A ladainha e a bênção final preservam as palavras do livreto, inclusive suas grafias tradicionais; os demais ajustes de escrita já existentes foram mantidos.
 
 ---
 
