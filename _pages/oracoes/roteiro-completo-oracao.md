@@ -42,28 +42,26 @@ Para todo sempre amém (bis).
 
 Aqui ajoelho Senhor, nesta mesa de afinar, minha alma se alegra, que rico manjar, 
 manjar tão delicado, foi para a mão do Senhor, alegre minha alma e consola meu espírito, 
-que aqui vou receber meu Senhor Jesus Cristo. Senhor meu, Jesus Cristo, Deus e homem verdadeiro,
+que aqui vou receber meu Senhor Jesus Cristo. Senhor meu, Jesus Cristo, Deus e homem verdadeiro, Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração de Vos ter ofendido e merecido o Inferno; e proponho firmemente, ajudado com os auxílios de Vossa Divina Graça, emendar-me e nunca mais Vos tornar a ofender; e espero alcançar o perdão de minhas culpas por Vossa infinita misericórdia. Amém.
 
-Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração de Vos ter ofendido e merecido o Inferno; e proponho firmemente, ajudado com os auxílios de Vossa Divina Graça, emendar-me e nunca mais Vos tornar a ofender; e espero alcançar o perdão de minhas culpas por Vossa infinita misericórdia. Amém.
-
-## Creio em Deus-Pai
+## Credo
 
 Creio em Deus-Pai, todo poderoso, criador do céu e da terra, e em Jesus Cristo, seu único filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo, nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado, desceu à mansão dos mortos, ressuscitou ao terceiro dia, subiu aos céus, está sentado à direita de Deus Pai todo poderoso, de onde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na Santa Igreja Católica, na comunhão dos Santos, na remissão dos pecados, na ressurreição da carne, na vida eterna.  
 Amém.
 
-Deus vos salve. Virgem Filha de Deus Pai!  
-Deus vos salve. Virgem Mãe de Deus Filho!  
-Deus vos salve. Esposa do Divino Espírito Santo!  
-Deus vos salve. Templo e Sacrário da Santíssima Trindade!  
-Deus vos salve. Rainha soberana sobre todas as criaturas.
+---
 
-Deus, adjutório meu, intentos, domine.  
-Deus, nos assistimos, glória ao Pai, ao Filho, e ao Espírito Santo, se puder, o princípio é, é de nunca sempre, e do século, sacrário, amém.
+Deus vos salve. Virgem Filha de Deus Pai! Deus vos salve. Virgem Mãe de Deus Filho! Deus vos salve. Esposa do Divino Espírito Santo! Deus vos salve. Templo e Sacrário da Santíssima Trindade! Deus vos salve. Rainha soberana sobre todas as criaturas. Deus, adjutório meu, intentos, domine. Deus, nos assistimos, glória ao Pai, ao Filho, e ao Espírito Santo, se puder, o princípio é, é de nunca sempre, e do século, sacrário, amém.
 
 Amado Jesus, José, Joaquim, Ana e Maria, eu vos dou o meu coração, minha alma, minha alma. 
 Assistimos de vós piedade na última agonia, salve Virgem dolorosa, amparo dos pecadores, daí-me pela vossa dor as dores de nossos pecados.  
+
+
 Ó meu bom Jesus! Perdoai-nos e livrai-nos do fogo do inferno. Levai as almas todas para o céu e socorrei, principalmente, as que mais precisarem.  
-Minha Virgem Santíssima, que vos permitais que viva e não morra em pecado mortal; pecado mortal não é de morrer, e a Virgem Santíssima nós é de valei.
+
+---
+
+Minha Virgem Santíssima, que vos permitais que viva e não morra em pecado mortais; pecado mortais não é de morrer, e a Virgem Santíssima nós é de valei.
 
 ## Ladainha de Nossa Senhora em Latim
 
@@ -152,6 +150,77 @@ Agui no deus que tou em pecado do mundo, que tou em ado do mundo, mizererenobre.
 
 *(Se for necessário, rezar mais ladainha)*
 
+## Ladainha Nossa Senhora em Português
+
+Senhor, tende piedade de nós.  
+Cristo, tende piedade de nós.  
+Senhor, tende piedade de nós.  
+Cristo, ouvi-nos.  
+Cristo, atendei-nos.  
+Deus Pai do Céu, tende piedade de nós.  
+Deus Filho, Redentor do mundo, tende piedade de nós.  
+Deus Espírito Santo, tende piedade de nós.  
+Santíssima Trindade, que sois um só.  
+Deus, tende piedade de nós.  
+
+Santa Maria, **rogai por nós.**.  
+Santa Mãe de Deus,  
+Santa Virgem das virgens,  
+Mãe de Cristo,  
+Mãe da Igreja,  
+Mãe da divina graça,  
+Mãe puríssima,  
+Mãe castíssima,  
+Mãe imaculada,  
+Mãe intacta,  
+Mãe amável,  
+Mãe admirável,  
+Mãe do bom conselho,  
+Mãe do Criador,  
+Mãe do Salvador,  
+Virgem prudentíssima,  
+Virgem venerável,  
+Virgem louvável,  
+Virgem poderosa,  
+Virgem clemente,  
+Virgem fiel,  
+Espelho de justiça,  
+Sede de sabedoria,  
+Causa da nossa alegria,  
+Vaso espiritual,  
+Vaso honorífico,  
+Vaso insigne de devoção,  
+Rosa mística,  
+Torre de Davi,  
+Torre de marfim,  
+Casa de ouro,  
+Arca da aliança,  
+Porta do céu,  
+Estrela da manhã,  
+Saúde dos enfermos,  
+Refúgio dos pecadores,  
+Consoladora dos aflitos,  
+Auxílio dos cristãos,  
+Rainha dos Anjos,  
+Rainha dos Patriarcas,  
+Rainha dos Profetas,  
+Rainha dos Apóstolos,  
+Rainha dos Mártires,  
+Rainha dos Confessores,  
+Rainha das Virgens,  
+Rainha de todos os Santos,  
+Rainha concebida sem pecado original,  
+Rainha elevada ao céu,  
+Rainha do Sacratíssimo Rosário,  
+Rainha das famílias,  
+Rainha da paz,  
+
+Cordeiro de Deus, que tirais o pecado do mundo, perdoai-nos, Senhor.  
+Cordeiro de Deus, que tirais o pecado do mundo, ouvi-nos, Senhor.  
+Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.  
+
+Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo.  
+
 ## Bendito da Salve Rainha
 
 Quem quiser ver a Jesus (bis) contrito no coração  
@@ -176,7 +245,10 @@ Amém.
 
 **Oremos:** Infundi, Senhor, em vossa graça, a vossa alma, porque nós conhecemos, pela anunciação dos anjos, a encarnação de Jesus Cristo vosso filho, cheguemos, por sua paixão, morte e cruz, à glória da ressurreição. Pelo mesmo Cristo, Senhor nosso, amém. Amém, Jesus, rogai por nós, nosso Senhor (três Reis Magos), para que sejamos dignos das promessas de Cristo.
 
-*(Oferecimento da reza)*
+## Oferecimento da reza
+Oferecemos um Pai-Nosso, uma Ave-Maria, Salve-Rainha e essa ladainha, que foram rezadas hoje neste dia, acompanhadas com todas as orações que rezamos neste momento, em louvor ao Sacratíssimo Menino Jesus, aos Senhores Três Reis Magos, a São José e Santa Maria, que é a nossa Família de Nazaré; intenção do dono desta promessa, conforme vós prometeu, e também foliões, folionas e todos seus devotos. A ti vos entrego de coração todos esses pedidos de oração e fé. Quero que receba essa ladainha com muito amor, porque somos devotos do nosso Menino Jesus, nosso Salvador.
+
+Pedimos a Deus que ampare o dono desta promessa, acolha debaixo da sua proteção divina e livre de todos os perigos.
 
 *(Bendito para beijar)*
 
@@ -217,17 +289,19 @@ Aqui viemos todos de bom coração / lançai, meu Senhor, a vossa bênção (bis
 
 A benção de Deus onipotente, que vem sobre nós, Pai, do Filho, Espírito Santo, nos defende para sempre, amém, Jesus.
 
+---
+
 Meu Jesus crucificado, filha da Virgem Maria, vós permitais que esta noite nós passe em paz, e a manhã por todo dia, vós permitais que nossa alma não pena. A Jesus, Ave Maria, Ave Maria concebida sem pecado original.  
 
-Ave Maria, cheia de graça, o Senhor é convosco, bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém, Jesus, Maria, José.
+---
 
-Glória seja ao Pai, glória seja o Filho, glória Espírito Santo, seu amor também, que Ele é um só Deus em pessoas três, agora e sempre e sem fim, amém. Amém, amém, Jesus, por nós.
+Ave Maria, cheia de graça, o Senhor é convosco, bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém, Jesus, Maria, José. Glória seja ao Pai, glória seja o Filho, glória Espírito Santo, seu amor também, que Ele é um só Deus em pessoas três, agora e sempre e sem fim, amém. Amém, amém, Jesus, por nós.
 
 ## Sinal da Cruz
 
 Pelo sinal da santa cruz...  
 Louvado seja Nosso Senhor Jesus Cristo,  
-E para sempre seja louvads Nossa Mãe Maria Santíssima.
+E para sempre seja louvada Nossa Mãe Maria Santíssima.
 
 ## Os Vivas
 
@@ -247,7 +321,7 @@ Não nasceu em cama de ouro / nem em cama de cortina / nasceu numa manjedoura / 
 
 Os anjos desceu do céu / pra visitar Maria / Maria rezava a noite / os anjos pro céu subia (bis)
 
-Ofereço este bendito / pro Senhor que está na cruz / entenção de São José / para sempre amém, Jesus (bis)
+Ofereço este bendito / pro Senhor que está na cruz / intenção de São José / para sempre amém, Jesus (bis)
 
 ### Bendito de São João
 
@@ -265,23 +339,30 @@ São João se bem soubesse / quando era o seu dia / descia do céu à terra / co
 
 Ajoelha, pecador / aos pés de São João Batista / mensageiro ele é de Deus / e padrinho de Jesus Cristo (bis)
 
-Ofereço este bendito / para o Senhor que está na cruz / em tenção de João Batista / para sempre amém, Jesus (bis)
+Ofereço este bendito / para o Senhor que está na cruz / intenção de João Batista / para sempre amém, Jesus (bis)
 
 ### Benditos para Beijar
 
-Bendito é louvado seja (bis). Ô Menino Jesus é nascido (bis).  
-No ventre da Virgem Maria (bis). Nove meses Ele andava escondido (bis).
+Bendito é louvado seja (bis).  
+Ô Menino Jesus é nascido (bis).  
+No ventre da Virgem Maria (bis).  
+Nove meses Ele andava escondido (bis).
 
 **Canto**  
-Minha santa lapinha coroada de flor (bis). Até pro ano se vivo eu for (bis).  
-Meu menino Deus, meu Senhor São José (bis). Até pro ano se Deus quiser (bis).
+Minha santa lapinha coroada de flor (bis).  
+Até pro ano se vivo eu for (bis).  
+Meu menino Deus, meu Senhor São José (bis).  
+Até pro ano se Deus quiser (bis).
 
 **Canto**  
 Eu já chamei, torno chamar (bis).  
 Os filhos de Deus, para vir beijar, primeiro beija os santos, depois o altar (bis).
 
 **Canto**  
-Andorinha do deserto, saia à fora e venha ver / a riqueza da lapinha onde Cristo veio nascer, os três Reis Magos vêm cantando na lapinha de Belém visitar Menino Deus que Nossa Senhora tem (bis).
+Andorinha do deserto, saia à fora e venha ver  
+A riqueza da lapinha onde Cristo veio nascer.  
+Os três Reis Magos vêm cantando na lapinha de Belém  
+Visitar Menino Deus que Nossa Senhora tem (bis).
 
 ### Bendito de Nossa Senhora
 
