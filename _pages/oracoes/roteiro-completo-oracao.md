@@ -1,0 +1,296 @@
+---
+title: "Roteiro Completo - Orações/Ladainhas/Benditos"
+permalink: /oracoes/roteiro-completo-oracao
+excerpt: "Roteiro completo da reza da Folia de Reis dos Ferreira - benditos, ladainha, credo e orações rezados do início ao fim da cerimônia"
+last_modified_at: 2026-08-16T12:00:00-03:00
+author_profile: false
+sidebar:
+  title: "Conteúdos"
+  nav: docs
+---
+
+## Início da Reza
+
+### Bendito Antes da Reza
+
+Bendito louvado seja,  
+Ó mãe de Deus das candeias (bis).  
+A mãe de Deus das candeias  
+A luz que mais alumeia (bis).
+
+Ó mãe de Deus das candeias  
+Acenderá sua luz (bis).  
+Acenderá sua luz  
+Pelo amor de Jesus (bis).
+
+A igreja lá da lapa  
+Foi feita de pedra e luz (bis).  
+Que vai doente vem são  
+E o cego volta a ver luz (bis).
+
+Ajoelha povo todo  
+Devoto do bom Jesus (bis).  
+Adoremos Deus menino  
+Nos pés da santa cruz (bis).
+
+O filho de Nossa Senhora  
+Foi nascido em Belém (bis).  
+Adoremos Deus menino  
+Para todo sempre amém (bis).
+
+(*Faça o sinal da cruz e o nome do Pai.*)
+
+Aqui ajoelho Senhor, nesta mesa de afinar, minha alma se alegra, que rico manjar, 
+manjar tão delicado, foi para a mão do Senhor, alegre minha alma e consola meu espírito, 
+que aqui vou receber meu Senhor Jesus Cristo. Senhor meu, Jesus Cristo, Deus e homem verdadeiro,
+
+Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração de Vos ter ofendido e merecido o Inferno; e proponho firmemente, ajudado com os auxílios de Vossa Divina Graça, emendar-me e nunca mais Vos tornar a ofender; e espero alcançar o perdão de minhas culpas por Vossa infinita misericórdia. Amém.
+
+## Creio em Deus-Pai
+
+Creio em Deus-Pai, todo poderoso, criador do céu e da terra, e em Jesus Cristo, seu único filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo, nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado, desceu à mansão dos mortos, ressuscitou ao terceiro dia, subiu aos céus, está sentado à direita de Deus Pai todo poderoso, de onde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na Santa Igreja Católica, na comunhão dos Santos, na remissão dos pecados, na ressurreição da carne, na vida eterna.  
+Amém.
+
+Deus vos salve. Virgem Filha de Deus Pai!  
+Deus vos salve. Virgem Mãe de Deus Filho!  
+Deus vos salve. Esposa do Divino Espírito Santo!  
+Deus vos salve. Templo e Sacrário da Santíssima Trindade!  
+Deus vos salve. Rainha soberana sobre todas as criaturas.
+
+Deus, adjutório meu, intentos, domine.  
+Deus, nos assistimos, glória ao Pai, ao Filho, e ao Espírito Santo, se puder, o princípio é, é de nunca sempre, e do século, sacrário, amém.
+
+Amado Jesus, José, Joaquim, Ana e Maria, eu vos dou o meu coração, minha alma, minha alma. 
+Assistimos de vós piedade na última agonia, salve Virgem dolorosa, amparo dos pecadores, daí-me pela vossa dor as dores de nossos pecados.  
+Ó meu bom Jesus! Perdoai-nos e livrai-nos do fogo do inferno. Levai as almas todas para o céu e socorrei, principalmente, as que mais precisarem.  
+Minha Virgem Santíssima, que vos permitais que viva e não morra em pecado mortal; pecado mortal não é de morrer, e a Virgem Santíssima nós é de valei.
+
+## Ladainha de Nossa Senhora em Latim
+
+Quire elezone  
+Cristo elezone  
+Quire elezone
+
+Cristo é Audinosso  
+Cristo zaldinoso  
+Pátria de seles, Deus
+
+Filho redentor em mãe de deus  
+Espírito em santo deus  
+Santa trinista olhos deus
+
+Santa Maria  
+Santa dejene em Christie  
+Santa virgon virgem
+
+Marta em Christie  
+Marta em divina Garcia  
+Marta em puríssima
+
+Marta em catissima  
+Marta em violata  
+Marta em termerata
+
+Marta era nabeles  
+Marta edimirabeles  
+Marta de boné conselho
+
+Marta criatórios  
+Marta em salvatório  
+Virgon prodentíssima
+
+Virgon veneranda  
+Virgon um pé de canda  
+Virgon o pote
+
+Virgon o ocleme  
+Virgon o fidele  
+Espelho da justíssima
+
+Sede em sapiência  
+Casa nossa estrela trissima  
+Vós espiritual
+
+Vós eronabeles  
+Vós ensina de vós cione  
+Rosa eramistica
+
+Torre em davinie  
+Torre em zebu  
+Dom me alizares
+
+Saule alizarca  
+Joana em ancele  
+A estrela matutina
+
+Saulo os enfermorios  
+Refúgio os pecatorios  
+Consolai seus afritorios
+
+Auxilio cristionorio  
+Rege no anjelorio  
+Rege na patriaclaro
+
+Rege na profetotio  
+Rege na postolorio  
+Rege no martiro
+
+Rege na confessora  
+Rege na virgem  
+Rege na santa roana
+
+Rege na sina da final concetra  
+Rege sacratíssimo meu rosário  
+Rege na imaculada conceicione  
+Rege na paz
+
+Senhor(a)... Socorrei aos pecadores, essa voz em seu louvores, mizererenobre.  
+Senhor(a)... recebeis com alegria essa voz em seu louvores, mizererenobre.  
+Agui no deus que tou em pecado do mundo, que tou em pecado do mundo, paz de nos dominé.  
+Agui no deus que tou em pecado do mundo, que tou em ado do mundoau de nos dominé.  
+Agui no deus que tou em pecado do mundo, que tou em ado do mundo, mizererenobre.
+
+*(Se for necessário, rezar mais ladainha)*
+
+## Bendito da Salve Rainha
+
+Quem quiser ver a Jesus (bis) contrito no coração  
+Desconjura do demônio (bis) amai Deus e seus irmãos  
+Nossa Senhora das Dores (bis) rogai pelos pecadores  
+Reza uma Salve Rainha (bis) pra Virgem da Conceição
+
+## Salve Rainha
+
+Salve, Rainha, Mãe de misericórdia,  
+Vida, doçura e esperança nossa, salve!  
+A vós bradamos os degredados filhos de Eva.  
+A vós suspiramos, gemendo e chorando, neste vale de lágrimas.  
+Eia, pois, advogada nossa: esses vossos olhos misericordiosos a nós volvei,  
+E depois deste desterro,  
+Mostrai-nos Jesus,  
+Bendito fruto do vosso ventre,  
+Ó clemente, ó piedosa, ó doce e sempre Virgem Maria.  
+Rogai por nós, Santa Mãe de Deus,  
+Para que sejamos dignos das promessas de Cristo.  
+Amém.
+
+**Oremos:** Infundi, Senhor, em vossa graça, a vossa alma, porque nós conhecemos, pela anunciação dos anjos, a encarnação de Jesus Cristo vosso filho, cheguemos, por sua paixão, morte e cruz, à glória da ressurreição. Pelo mesmo Cristo, Senhor nosso, amém. Amém, Jesus, rogai por nós, nosso Senhor (três Reis Magos), para que sejamos dignos das promessas de Cristo.
+
+*(Oferecimento da reza)*
+
+*(Bendito para beijar)*
+
+## Bendito Louvado Seja
+
+Bendito é louvado seja / a paixão do Redentor / que desceu do céu à terra / padeceu por nosso amor (bis)
+
+Vós entrego, meu Jesus / pela flor em que nasceu / pela hóstia consagrada e a cruz em que morreu (bis)
+
+Dai-nos o tempo, meu Jesus / soberano Rei da Glória / para que pedimos todos / Senhor, Deus, misericórdia (bis)
+
+Misericórdia, meu Deus / misericórdia, Senhor / misericórdia eu vos peço / pelos grandes pecadores (bis)
+
+Pela vossa cinco chagas / pelo vosso divino amor / pela vossa Mãe Santíssima / dai-nos o perdão, Senhor (bis)
+
+## Bendito do Senhor Deus
+
+Senhor Deus, misericórdia, misericórdia.  
+Senhor Deus, confesso-me que pequei, Senhor, misericórdia, misericórdia.
+
+Senhor Deus, pelas dores de nossa Mãe Maria Santíssima, Senhora Sant'Ana, Senhora das Neves, Senhora da Boa Vista, vos peço, Senhor, misericórdia, misericórdia.  
+Senhor Deus, pela sagrada morte e paixão, misericórdia, misericórdia.  
+Pequei, Senhor, pequei, tende misericórdia, Senhora, de nós.  
+Pequei, Senhor, pequei, tende misericórdia, Senhora, de nós.  
+Sacratíssima Mãe de Deus, rogai a Deus por nós. Bendito louvado seja, do Santíssimo Sacramento, da puríssima Conceição, da Virgem Maria, Senhora nossa, concebida com graça, sem pecado original, amém, Jesus.
+
+## Bendito da Benção Final
+
+Lá vem São Francisco / com toda grandeza / retrato de Cristo / ele é aí da pobreza (bis)
+
+Ele é pai da pobreza / de Deus, o amor / a mesma riqueza / Deus já desprezou (bis)
+
+Deus já desprezou / com todo o amor / achou bom Jesus / pra ser defensor (bis)
+
+Pra ser defensor / achou São Francisco / dai-nos a esmola / pra chagas de Cristo (bis)
+
+Aqui viemos todos de bom coração / lançai, meu Senhor, a vossa bênção (bis)
+
+A benção de Deus onipotente, que vem sobre nós, Pai, do Filho, Espírito Santo, nos defende para sempre, amém, Jesus.
+
+Meu Jesus crucificado, filha da Virgem Maria, vós permitais que esta noite nós passe em paz, e a manhã por todo dia, vós permitais que nossa alma não pena. A Jesus, Ave Maria, Ave Maria concebida sem pecado original.  
+
+Ave Maria, cheia de graça, o Senhor é convosco, bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém, Jesus, Maria, José.
+
+Glória seja ao Pai, glória seja o Filho, glória Espírito Santo, seu amor também, que Ele é um só Deus em pessoas três, agora e sempre e sem fim, amém. Amém, amém, Jesus, por nós.
+
+## Sinal da Cruz
+
+Pelo sinal da santa cruz...  
+Louvado seja Nosso Senhor Jesus Cristo,  
+E para sempre seja louvads Nossa Mãe Maria Santíssima.
+
+## Os Vivas
+
+### Bendito de São José
+
+São José que caminhou / junto à Virgem Maria / tanto ele caminhava de noite / como caminhava ao dia (bis)
+
+Quando chegou em Belém / todo mundo dormia / abre as portas, meu povo / pra entrar a Virgem Maria (bis)
+
+São José de porta em porta / andava e não achou / chegou numa manjedoura / Maria se agasalhou (bis)
+
+São José foi buscar luz / que no mundo não havia / bendito louvado seja / Deus Menino já nascia (bis)
+
+Galo cantou meia-noite / dizendo Cristo nasceu / o boi perguntou a onde / o carneiro disse: em Belém (bis)
+
+Não nasceu em cama de ouro / nem em cama de cortina / nasceu numa manjedoura / onde o boi bento comia (bis)
+
+Os anjos desceu do céu / pra visitar Maria / Maria rezava a noite / os anjos pro céu subia (bis)
+
+Ofereço este bendito / pro Senhor que está na cruz / entenção de São José / para sempre amém, Jesus (bis)
+
+### Bendito de São João
+
+Bendito é louvado seja / São João no seu altar / dizendo todos que viva / São João na glória está (bis)
+
+Foi nascido em Belém / batizada no Jordão / e seu pai tendo seu filho / pôs o nome de João (bis)
+
+Pois o nome que traz / chamado por Zacarias / ele é primo de Jesus / e sobrinho de Maria (bis)
+
+De onde vem São João Batista / de manhã bem cedinho / vem de ser batizado / e também de ser padrinho (bis)
+
+São João batizou Cristo / Cristo batizou João / onde foram batizados / nas águas do rio Jordão (bis)
+
+São João se bem soubesse / quando era o seu dia / descia do céu à terra / com prazer e alegria (bis)
+
+Ajoelha, pecador / aos pés de São João Batista / mensageiro ele é de Deus / e padrinho de Jesus Cristo (bis)
+
+Ofereço este bendito / para o Senhor que está na cruz / em tenção de João Batista / para sempre amém, Jesus (bis)
+
+### Benditos para Beijar
+
+Bendito é louvado seja (bis). Ô Menino Jesus é nascido (bis).  
+No ventre da Virgem Maria (bis). Nove meses Ele andava escondido (bis).
+
+**Canto**  
+Minha santa lapinha coroada de flor (bis). Até pro ano se vivo eu for (bis).  
+Meu menino Deus, meu Senhor São José (bis). Até pro ano se Deus quiser (bis).
+
+**Canto**  
+Eu já chamei, torno chamar (bis).  
+Os filhos de Deus, para vir beijar, primeiro beija os santos, depois o altar (bis).
+
+**Canto**  
+Andorinha do deserto, saia à fora e venha ver / a riqueza da lapinha onde Cristo veio nascer, os três Reis Magos vêm cantando na lapinha de Belém visitar Menino Deus que Nossa Senhora tem (bis).
+
+### Bendito de Nossa Senhora
+
+Graças vós damos, Senhora, Virgem por Deus escolhida para a Mãe do Redentor, ô Senhora Aparecida (bis).
+
+Louvamos sempre Maria, Mãe de Deus, autor da vida, louvemos com alegria, ô Senhora Aparecida (bis).
+
+Com a rosa entre os espinhos, de graças enriquecida, sempre foi pura e sem mancha, ô Senhora Aparecida (bis).
+
+Quem quiser ser feliz, nesta e na outra vida, devemos ser devotos da Senhora Aparecida (bis).
+
+Ofereço este bendito pra Senhora Aparecida, que abençoe aqui teus filhos, Virgem Mãe Aparecida (bis).

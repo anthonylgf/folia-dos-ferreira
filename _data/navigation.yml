@@ -5,6 +5,8 @@ main:
     url: /linha-do-tempo
   - title: "Tabelas"
     url: /lista-tabelas
+  - title: "Orações"
+    url: /lista-oracoes
   - title: "Contribuir"
     url: /como-contribuir
 
@@ -52,6 +54,10 @@ docs:
         url: /tabelas/tabela-morador
       - title: "Versos - Saudar Moradores"
         url: /tabelas/versos-tabela-morador
+  - title: "Roteiro Completo"
+    children:
+      - title: "Roteiro - Todas Orações"
+        url: /oracoes/roteiro-completo-oracao
   - title: "Contribuir"
     children:
       - title: "Como contribuir para o projeto"

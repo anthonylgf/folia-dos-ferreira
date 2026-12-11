@@ -2,7 +2,7 @@
 
 Site dedicado a preservar a história e as tradições da Folia de Reis da família Ferreira, localizada no distrito de São Joaquim, na cidade de Januária, Minas Gerais. Desde 1952 com muita devoção e tradição.
 
-O site apresenta a linha do tempo dos imperadores da folia, as tabelas (cânticos cerimoniais) utilizadas durante os festejos, e links para as redes sociais da comunidade.
+O site apresenta a linha do tempo dos imperadores da folia, as tabelas (cânticos cerimoniais) e as orações e ladainhas rezadas durante os festejos, e links para as redes sociais da comunidade.
 
 **Acesse o site:** [https://foliadereisdosferreiras.com.br](https://foliadereisdosferreiras.com.br)
 
@@ -133,7 +133,9 @@ folia-dos-ferreira/
 │   ├── contribuir.md        # Como contribuir com o projeto
 │   ├── linha-do-tempo.md    # Linha do tempo dos imperadores
 │   ├── lista-tabelas.md     # Índice das tabelas cerimoniais
-│   └── tabelas/             # Tabelas (cânticos) e versos utilizados na folia
+│   ├── tabelas/             # Tabelas (cânticos) e versos utilizados na folia
+│   ├── lista-oracoes.md     # Acesso ao roteiro completo de orações
+│   └── oracoes/             # Roteiro completo de orações, benditos e ladainhas
 ├── assets/
 │   └── images/              # Imagens e logos do site
 ├── index.html               # Página inicial
@@ -141,6 +143,14 @@ folia-dos-ferreira/
 ├── CNAME                    # Domínio customizado para GitHub Pages
 ├── Gemfile                  # Dependências Ruby
 ```
+
+---
+
+## Orações e livreto
+
+As orações, benditos e ladainhas estão reunidos apenas no roteiro completo, acessível pelo menu lateral e pela página de orações. O roteiro segue a sequência e a estrutura de títulos do livreto, sem páginas individuais de orações.
+
+A Salve Rainha inclui o trecho “e depois deste desterro” e o Oremos. A ladainha e a bênção final preservam as palavras do livreto, inclusive suas grafias tradicionais; os demais ajustes de escrita já existentes foram mantidos.
 
 ---
 
