@@ -1,0 +1,46 @@
+---
+layout: null
+title: "Livreto de Orações — Versão para Impressão"
+permalink: /livreto/imprimir/
+excerpt: "Versão para impressão do livreto de orações da Folia de Reis dos Ferreira em A5, com opção de imposição em A4 para dobrar e grampear."
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{% include livreto/head.html %}
+<style id="regra-pagina">@page { size: 148mm 210mm; margin: 0; }</style>
+</head>
+<body class="livreto-corpo">
+  <a class="pular-link" href="#paginas">Pular para as páginas</a>
+  <header class="barra">
+    <a class="barra__marca" href="{{ '/livreto/' | relative_url }}">
+      <span aria-hidden="true">✦</span><span class="barra__marca-texto">Voltar ao livreto</span>
+    </a>
+    <nav class="barra__acoes" aria-label="Formato de impressão">
+      <a class="botao" data-formato="a5" href="?formato=a5">A5 (página única)</a>
+      <a class="botao" data-formato="a4" href="?formato=a4">A4 dobrado (livreto)</a>
+      <button id="btn-imprimir" class="botao" type="button">Imprimir</button>
+    </nav>
+  </header>
+
+  <main id="livreto" aria-busy="true" data-capa="{{ '/assets/images/livreto-capa.jpg' | relative_url }}">
+    <h1 class="visualmente-oculto">Livreto de Orações — versão para impressão</h1>
+    <div class="impressao__aviso">
+      <p>O livreto tem <strong id="total-paginas">…</strong> páginas no formato A5 (148 × 210 mm).
+      Também pode baixar os arquivos prontos:
+      <a href="{{ '/assets/livreto/livreto-oracoes-a5.pdf' | relative_url }}" class="link-ouro" download>PDF A5</a> ·
+      <a href="{{ '/assets/livreto/livreto-oracoes-a4-livreto.pdf' | relative_url }}" class="link-ouro" download>PDF A4 para dobrar</a>.</p>
+      <p><strong>Para imprimir em casa (A4 dobrado):</strong> escolha “A4 dobrado”, imprima em
+      <em>frente e verso</em> virando pela <em>borda curta</em>, em escala 100% (sem “ajustar à página”),
+      dobre as folhas ao meio e grampeie na dobra.</p>
+    </div>
+    <p id="carregando" class="carregando" role="status">Montando as páginas…</p>
+    <div id="paginas" class="impressao__paginas"></div>
+  </main>
+
+  {% include livreto/conteudo.html %}
+  <script src="{{ '/assets/js/livreto-paginacao.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/livreto-impressao.js' | relative_url }}"></script>
+</body>
+</html>

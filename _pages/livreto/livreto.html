@@ -1,0 +1,50 @@
+---
+layout: null
+title: "Livreto de Orações"
+permalink: /livreto/
+excerpt: "Livreto digital do roteiro de orações da Folia de Reis dos Ferreira: benditos, ladainhas, credo e orações para folhear página a página, com sumário e versão para impressão em A5."
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{% include livreto/head.html %}
+</head>
+<body class="livreto-corpo">
+  <a class="pular-link" href="#palco">Pular para o livreto</a>
+  <div class="folheador">
+    <header class="barra">
+      <a class="barra__marca" href="{{ '/' | relative_url }}" aria-label="Folia dos Ferreira — página inicial">
+        <span aria-hidden="true">✦</span><span class="barra__marca-texto">Folia dos Ferreira — Livreto de Orações</span>
+      </a>
+      <nav class="barra__acoes" aria-label="Outras versões do livreto">
+        <a class="botao" href="{{ '/oracoes/roteiro-completo-oracao' | relative_url }}">Ler<span class="rotulo-longo"> como texto</span></a>
+        <a class="botao" href="{{ '/livreto/imprimir/' | relative_url }}">Imprimir<span class="rotulo-longo"> / PDFs</span></a>
+        <a class="botao botao--primario" href="{{ '/assets/livreto/livreto-oracoes-a5.pdf' | relative_url }}" download><span class="rotulo-longo">Baixar </span>PDF</a>
+      </nav>
+    </header>
+
+    <main id="livreto" class="palco-area" aria-busy="true" data-capa="{{ '/assets/images/livreto-capa.jpg' | relative_url }}">
+      <h1 class="visualmente-oculto">Livreto de Orações da Folia dos Ferreira</h1>
+      <div id="palco" class="palco" tabindex="-1" role="region" aria-roledescription="livro" aria-label="Livreto: use as setas para virar as páginas">
+        <p id="carregando" class="carregando" role="status">Montando as páginas do livreto…</p>
+        <div id="livro-moldura" class="livro-moldura"></div>
+      </div>
+
+      <nav class="controles" aria-label="Navegação entre páginas">
+        <button id="btn-primeira" class="botao" type="button" aria-label="Ir para a capa">⏮</button>
+        <button id="btn-anterior" class="botao" type="button" aria-label="Página anterior">◀</button>
+        <span id="indicador" class="indicador" role="img">–</span>
+        <button id="btn-proxima" class="botao" type="button" aria-label="Próxima página">▶</button>
+        <button id="btn-ultima" class="botao" type="button" aria-label="Ir para a contracapa">⏭</button>
+      </nav>
+      <p class="dica">Use as setas do teclado, clique na página ou arraste para virar.</p>
+      <p id="aviso-pagina" class="visualmente-oculto" aria-live="polite"></p>
+    </main>
+  </div>
+
+  {% include livreto/conteudo.html %}
+  <script src="{{ '/assets/js/livreto-paginacao.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/livreto-folheador.js' | relative_url }}"></script>
+</body>
+</html>

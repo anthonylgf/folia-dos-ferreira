@@ -1,0 +1,13 @@
+{%- comment -%}
+  Conteúdo do livreto: o mesmo roteiro exibido em /oracoes/roteiro-completo-oracao.
+  Fica num <template> (inerte) e é paginado em A5 por assets/js/livreto-paginacao.js.
+{%- endcomment -%}
+{%- capture roteiro -%}{% include oracoes/roteiro.md %}{%- endcapture -%}
+<template id="conteudo-livreto">
+{{ roteiro | markdownify }}
+</template>
+<noscript>
+  <p class="carregando">O livreto precisa de JavaScript para montar as páginas.
+  Leia o <a href="{{ '/oracoes/roteiro-completo-oracao' | relative_url }}" class="link-ouro">roteiro completo de orações</a>
+  ou baixe o <a href="{{ '/assets/livreto/livreto-oracoes-a5.pdf' | relative_url }}" class="link-ouro">PDF para impressão</a>.</p>
+</noscript>
