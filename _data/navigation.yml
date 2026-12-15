@@ -58,6 +58,10 @@ docs:
     children:
       - title: "Roteiro - Todas Orações"
         url: /oracoes/roteiro-completo-oracao
+      - title: "Livreto de Orações"
+        url: /livreto/
+      - title: "Livreto para Impressão"
+        url: /livreto/imprimir/
   - title: "Contribuir"
     children:
       - title: "Como contribuir para o projeto"

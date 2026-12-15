@@ -1,0 +1,941 @@
+/* ==========================================================================
+   Livreto de Orações — Folia dos Ferreira
+   Páginas em A5 (148 × 210 mm), usadas tanto no folheador quanto na
+   versão para impressão. As medidas internas das páginas são em mm para
+   que a paginação seja idêntica na tela e no papel.
+   ========================================================================== */
+
+:root {
+  --azul-noite: #0f1f4d;
+  --azul: #14285f;
+  --azul-capa: #2448a8;
+  --ouro: #e0b95b;          /* ouro claro, para fundos escuros */
+  --ouro-texto: #8a6517;    /* ouro escuro, contraste AA sobre o papel */
+  --papel: #fffdf7;
+  --tinta: #1d1d24;
+  --tinta-suave: #4a4a55;
+
+  --pagina-l: 148mm;
+  --pagina-a: 210mm;
+  --margem-topo: 12mm;
+  --margem-base: 11mm;
+  --margem-interna: 18mm;   /* lado da lombada/grampo */
+  --margem-externa: 14mm;
+
+  /* miolo em sem serifa (Source Sans 3: alta legibilidade em corpo pequeno e
+     acentuação completa); a capa mantém a Garamond */
+  --fonte-texto: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+  --fonte-capa: "EB Garamond", "Garamond", "Georgia", serif;
+  --fonte-rotulo: "Poppins", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Página A5 ---------------------------------------------------- */
+
+.pagina {
+  position: relative;
+  box-sizing: border-box;
+  width: var(--pagina-l);
+  height: var(--pagina-a);
+  overflow: hidden;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--fonte-texto);
+  font-size: 11.5pt;
+  line-height: 1.42;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.pagina--conteudo {
+  display: grid;
+  grid-template-rows: 9mm 1fr 10mm;
+  padding: var(--margem-topo) var(--margem-externa) var(--margem-base) var(--margem-interna);
+}
+
+/* Páginas pares ficam à esquerda: a margem maior vai para a direita (lombada) */
+.pagina--par.pagina--conteudo {
+  padding-left: var(--margem-externa);
+  padding-right: var(--margem-interna);
+}
+
+.pagina__cabecalho {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  font-family: var(--fonte-rotulo);
+  font-size: 6.5pt;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ouro-texto);
+}
+
+.pagina--par .pagina__cabecalho {
+  justify-content: flex-start;
+}
+
+.pagina__cabecalho span {
+  padding-bottom: 1.5mm;
+  border-bottom: 0.25mm solid rgba(138, 101, 23, 0.35);
+}
+
+.pagina__corpo {
+  overflow: hidden;
+  min-height: 0;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+.pagina__corpo > :first-child {
+  margin-top: 0;
+}
+
+.pagina__rodape {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  font-family: var(--fonte-texto);
+  font-size: 9pt;
+  color: var(--tinta-suave);
+}
+
+.pagina__rodape span::before,
+.pagina__rodape span::after {
+  content: "";
+  display: inline-block;
+  width: 5mm;
+  height: 0.25mm;
+  margin: 0 2.5mm;
+  vertical-align: middle;
+  background: rgba(138, 101, 23, 0.5);
+}
+
+/* ---------- Tipografia do conteúdo -------------------------------------- */
+
+:where(.pagina) h2 {
+  margin: 7mm 0 3.5mm;
+  font-size: 15pt;
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--azul);
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+:where(.pagina) h2::after {
+  content: "✦";
+  display: block;
+  margin-top: 1.5mm;
+  font-size: 7pt;
+  color: var(--ouro-texto);
+}
+
+:where(.pagina) h3 {
+  margin: 5mm 0 2.5mm;
+  font-size: 12.5pt;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--azul);
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+:where(.pagina) h2 + h3 {
+  margin-top: 1mm;
+}
+
+:where(.pagina) p {
+  margin: 0 0 2.6mm;
+}
+
+.prosa {
+  text-align: justify;
+  text-indent: 5mm;
+}
+
+.prosa--continua {
+  text-indent: 0;
+}
+
+/* A primeira parte de um parágrafo quebrado entre páginas termina justificada */
+.prosa--partida {
+  text-align-last: justify;
+}
+
+.estrofe {
+  margin: 0 0 3mm;
+  padding-left: 4mm;
+  text-align: left;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+.estrofe .verso {
+  display: block;
+  padding-left: 5mm;
+  text-indent: -5mm; /* recuo deslocado para versos longos */
+}
+
+.estrofe .verso--rotulo {
+  margin-top: 1mm;
+  font-family: var(--fonte-rotulo);
+  font-size: 7.5pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ouro-texto);
+}
+
+.estrofe .verso--rotulo strong {
+  font-weight: 600;
+}
+
+.bis {
+  font-size: 0.85em;
+  font-style: italic;
+  color: var(--tinta);
+  white-space: nowrap;
+}
+
+.rubrica {
+  margin: 1mm 0 3mm;
+  font-size: 10.5pt;
+  font-style: italic;
+  text-align: center;
+  color: var(--tinta);
+}
+
+.vinheta {
+  margin: 2mm 0 4mm;
+  border: 0;
+  text-align: center;
+  font-size: 8pt;
+  letter-spacing: 0.6em;
+  color: var(--ouro-texto);
+}
+
+.vinheta::before {
+  content: "✦ ✦ ✦";
+}
+
+:where(.pagina) strong {
+  font-weight: 600;
+  color: var(--azul);
+}
+
+/* Fecho ao final das orações */
+.fecho {
+  margin: 8mm 0 0;
+  text-align: center;
+  color: var(--ouro-texto);
+}
+
+.fecho p {
+  margin: 1.5mm 0 0;
+  font-size: 12pt;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: var(--azul);
+}
+
+/* ---------- Capa e contracapa ------------------------------------------- */
+
+.pagina--capa,
+.pagina--contracapa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  /* Gradiente amostrado das bordas da arte (#2851b3 → #152854) para que a
+     imagem, que ocupa toda a largura no topo, se funda ao fundo da página */
+  /* mesmo degradê diagonal da arte original (#2851b3 → #152854) */
+  background: linear-gradient(150deg, #2d58bd 0%, #2448a8 35%, #1b3888 65%, #142a5c 100%);
+}
+
+.capa__arte {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 4mm;
+}
+
+.capa__titulo {
+  margin: 1mm 0 0;
+  font-family: var(--fonte-capa);
+  font-size: 27pt;
+  font-weight: 500;
+  line-height: 1.1;
+  text-align: center;
+  color: #fff;
+}
+
+.capa__titulo::after {
+  content: none;
+}
+
+.capa__subtitulo {
+  margin: 4mm 0 0;
+  font-family: var(--fonte-rotulo);
+  font-size: 8pt;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+.capa__rodape {
+  margin-top: auto;
+  margin-bottom: 14mm;
+  font-family: var(--fonte-rotulo);
+  font-size: 7pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+
+
+/* ---------- Folha de rosto ---------------------------------------------- */
+
+.pagina--rosto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20mm 16mm;
+  text-align: center;
+}
+
+.rosto__estrela {
+  font-size: 14pt;
+  color: var(--ouro-texto);
+}
+
+.rosto__titulo {
+  margin: 6mm 0 3mm;
+  font-size: 22pt;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--azul);
+}
+
+.rosto__titulo::after {
+  content: none;
+}
+
+.rosto__subtitulo {
+  margin: 0;
+  font-size: 11.5pt;
+  font-style: italic;
+  color: var(--tinta-suave);
+}
+
+.rosto__filete {
+  width: 30mm;
+  height: 0.3mm;
+  margin: 9mm auto;
+  border: 0;
+  background: var(--ouro-texto);
+  opacity: 0.6;
+}
+
+.rosto__autoria {
+  margin: 0;
+  font-size: 13pt;
+  color: var(--azul);
+}
+
+.rosto__local {
+  margin: 2mm 0 0;
+  font-family: var(--fonte-rotulo);
+  font-size: 7pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ouro-texto);
+}
+
+
+/* ---------- Sumário ------------------------------------------------------ */
+
+.sumario__titulo {
+  margin-top: 2mm !important;
+}
+
+.sumario {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sumario li {
+  margin: 0 0 2.9mm;
+}
+
+.sumario a {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+  font-weight: 700;
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.sumario__item--sub a {
+  padding-left: 6mm;
+  font-size: 10.5pt;
+}
+
+.sumario__texto {
+  flex: 0 1 auto;
+}
+
+.sumario__pontos {
+  flex: 1 1 auto;
+  min-width: 6mm;
+  border-bottom: 0.35mm dotted rgba(29, 29, 36, 0.45);
+  transform: translateY(-1.2mm);
+}
+
+.sumario__numero {
+  flex: 0 0 auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.sumario a:focus-visible {
+  outline: 0.5mm solid var(--azul-capa);
+  outline-offset: 0.8mm;
+}
+
+/* ---------- Página em branco -------------------------------------------- */
+
+.pagina--branca {
+  background: var(--papel);
+}
+
+/* ---------- Área de medição (fora da tela) ------------------------------- */
+
+.livreto-medicao {
+  position: absolute;
+  top: 0;
+  left: -10000px;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Elementos comuns de interface (folheador e impressão)
+   ========================================================================== */
+
+.livreto-corpo {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--fonte-rotulo);
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 50% 30%, #1f3a86 0%, transparent 60%),
+    var(--azul-noite);
+}
+
+.pular-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--azul);
+}
+
+.pular-link:focus {
+  top: 1rem;
+}
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.75rem clamp(0.75rem, 3vw, 2rem);
+  background: rgba(8, 18, 48, 0.85);
+  border-bottom: 1px solid rgba(224, 185, 91, 0.25);
+}
+
+.barra__marca {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+}
+
+.barra__marca span {
+  color: var(--ouro);
+}
+
+.barra__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 1px solid rgba(224, 185, 91, 0.55);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: 500 0.875rem/1 var(--fonte-rotulo);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.botao:hover {
+  background: var(--ouro);
+  color: var(--azul-noite);
+}
+
+.botao:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.botao--primario {
+  background: var(--ouro);
+  border-color: var(--ouro);
+  color: var(--azul-noite);
+}
+
+.botao--primario:hover {
+  background: #f1cd75;
+}
+
+.botao[disabled] {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.botao[disabled]:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.visualmente-oculto {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.carregando {
+  margin: 20vh auto 0;
+  text-align: center;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ==========================================================================
+   Folheador (livreto/index.html)
+   ========================================================================== */
+
+.folheador {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.palco {
+  position: relative;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: clamp(0.5rem, 2vw, 1.5rem);
+  touch-action: pan-y;
+}
+
+/* Caixa que ocupa o tamanho já escalado do livro */
+.livro-moldura {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.livro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+}
+
+.livro__deslocamento {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  perspective: 2600px;
+  transition: transform 0.8s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* --- Modo de duas páginas (livro aberto) --- */
+
+.livro--duplo {
+  width: calc(var(--pagina-l) * 2);
+  height: var(--pagina-a);
+}
+
+.livro--duplo.livro--fechado-frente .livro__deslocamento {
+  transform: translateX(-25%);
+}
+
+.livro--duplo.livro--fechado-verso .livro__deslocamento {
+  transform: translateX(25%);
+}
+
+.folha {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+  transition: transform 0.9s cubic-bezier(0.645, 0.045, 0.355, 1);
+  cursor: pointer;
+}
+
+.folha--virada {
+  transform: rotateY(-180deg);
+}
+
+.folha__face {
+  position: absolute;
+  inset: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.folha__face--verso {
+  transform: rotateY(180deg);
+}
+
+/* Sombra da dobra junto à lombada */
+.folha__face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 0.9s;
+}
+
+.folha__face--frente::after {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.16) 0, rgba(0, 0, 0, 0) 7%);
+}
+
+.folha__face--verso::after {
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.16) 0, rgba(0, 0, 0, 0) 7%);
+}
+
+/* Durante o giro, a página escurece levemente para simular a curvatura */
+.folha--girando .folha__face::after {
+  animation: sombra-giro 0.9s ease-in-out;
+}
+
+@keyframes sombra-giro {
+  0%   { box-shadow: inset 0 0 0 rgba(0, 0, 0, 0); background-color: rgba(0, 0, 0, 0); }
+  50%  { box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.25); background-color: rgba(0, 0, 0, 0.12); }
+  100% { box-shadow: inset 0 0 0 rgba(0, 0, 0, 0); background-color: rgba(0, 0, 0, 0); }
+}
+
+/* --- Modo de uma página (telas estreitas) --- */
+
+.livro--simples {
+  width: var(--pagina-l);
+  height: var(--pagina-a);
+}
+
+.livro--simples .pagina {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+  transform-origin: 0 50%;
+}
+
+.livro--simples .pagina.pagina--atual,
+.livro--simples .pagina.pagina--animando {
+  visibility: visible;
+}
+
+.livro--simples .pagina--animando {
+  z-index: 2;
+}
+
+.pagina--saindo {
+  animation: virar-saida 0.7s cubic-bezier(0.55, 0.06, 0.68, 0.19) forwards;
+}
+
+.pagina--entrando {
+  animation: virar-entrada 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@keyframes virar-saida {
+  0%   { transform: perspective(1800px) rotateY(0); filter: brightness(1); }
+  100% { transform: perspective(1800px) rotateY(-100deg); filter: brightness(0.6); }
+}
+
+@keyframes virar-entrada {
+  0%   { transform: perspective(1800px) rotateY(-100deg); filter: brightness(0.6); }
+  100% { transform: perspective(1800px) rotateY(0); filter: brightness(1); }
+}
+
+/* --- Controles do folheador --- */
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 0.75rem;
+  padding: 0.6rem 1rem calc(0.8rem + env(safe-area-inset-bottom));
+}
+
+.controles .botao {
+  min-width: 44px;
+  padding: 0 0.9rem;
+  font-size: 1.05rem;
+}
+
+.indicador {
+  min-width: 9.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+  font-variant-numeric: tabular-nums;
+}
+
+.dica {
+  margin: 0;
+  padding: 0 1rem 0.4rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 640px) {
+  .barra__marca-texto,
+  .rotulo-longo {
+    display: none;
+  }
+
+  .barra {
+    flex-wrap: nowrap;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .barra__acoes {
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+  }
+
+  .botao {
+    padding: 0 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .controles {
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+  }
+
+  .controles .botao {
+    padding: 0 0.6rem;
+  }
+
+  .indicador {
+    min-width: 4.5rem;
+  }
+
+  .dica {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folha,
+  .livro__deslocamento {
+    transition: none;
+  }
+
+  .pagina--saindo,
+  .pagina--entrando,
+  .folha--girando .folha__face::after {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Versão para impressão (livreto/imprimir/)
+   ========================================================================== */
+
+.impressao__aviso {
+  max-width: 46rem;
+  margin: 1.25rem auto 0;
+  padding: 0 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.impressao__aviso strong {
+  color: var(--ouro);
+}
+
+.impressao__paginas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10mm;
+  padding: 10mm 0 20mm;
+}
+
+.impressao__paginas .pagina {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Folha A4 deitada com duas páginas A5 (imposição para livreto grampeado) */
+.folha-a4 {
+  display: flex;
+  width: 297mm;
+  height: 210mm;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.folha-a4 .pagina {
+  box-shadow: none;
+}
+
+.folha-a4__legenda {
+  margin: -6mm 0 0;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+@media print {
+  html,
+  body,
+  .livreto-corpo {
+    margin: 0;
+    padding: 0;
+    background: #fff !important;
+    min-height: 0;
+  }
+
+  .nao-imprimir,
+  .barra,
+  .impressao__aviso,
+  .folha-a4__legenda,
+  .pular-link {
+    display: none !important;
+  }
+
+  .impressao__paginas {
+    display: block;
+    padding: 0;
+  }
+
+  .impressao__paginas .pagina,
+  .folha-a4 {
+    box-shadow: none;
+    margin: 0;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .impressao__paginas > .pagina:last-of-type,
+  .impressao__paginas > .folha-a4:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .pagina--conteudo,
+  .pagina--rosto,
+  .pagina--branca {
+    background: #fff;
+  }
+
+  .sumario a {
+    color: var(--tinta);
+  }
+}
+
+/* ---------- Ajustes de estrutura ---------------------------------------- */
+
+.palco-area {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.link-ouro {
+  color: var(--ouro);
+  text-underline-offset: 2px;
+}
+
+.link-ouro:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Pré-visualização da impressão em telas estreitas: reduz as páginas para caber */
+@media screen and (max-width: 640px) {
+  .impressao__paginas {
+    zoom: 0.6;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .impressao__paginas {
+    zoom: 0.55;
+  }
+
+  .impressao__paginas .folha-a4 {
+    zoom: 0.55;
+  }
+}
+
+/* Contracapa: apenas o logotipo, centralizado, e o endereço do site */
+.pagina--contracapa {
+  justify-content: center;
+}
+
+.pagina--contracapa .capa__arte {
+  margin-top: auto;
+}
+
+.pagina--contracapa .capa__rodape {
+  margin-top: auto;
+}
