@@ -160,8 +160,6 @@
     p.appendChild(arte);
 
     if (contracapa) {
-      // versos do canto "Minha santa lapinha", rezado nos Benditos para Beijar
-      p.appendChild(criar("p", "contracapa__texto", "Minha santa lapinha coroada de flor,<br>até pro ano se vivo eu for.<br>Meu Menino Deus, meu Senhor São José,<br>até pro ano se Deus quiser."));
       p.appendChild(criar("p", "capa__rodape", "foliadereisdosferreiras.com.br"));
     } else {
       p.appendChild(criar("h1", "capa__titulo", "Roteiro de Orações"));
@@ -179,10 +177,7 @@
       '<p class="rosto__subtitulo">Orações, ladainhas e benditos<br>rezados pela Folia de Reis</p>' +
       '<hr class="rosto__filete">' +
       '<p class="rosto__autoria">Folia de Reis dos Ferreira</p>' +
-      '<p class="rosto__local">São Joaquim · Januária · MG · Desde 1952</p>' +
-      '<p class="rosto__nota">As orações estão na sequência em que são rezadas, ' +
-      "do início ao fim da reza. A grafia tradicional de algumas " +
-      "ladainhas foi preservada como é cantada pelos foliões.</p>";
+      '<p class="rosto__local">São Joaquim · Januária · MG · Desde 1952</p>';
     return { el: p };
   }
 
