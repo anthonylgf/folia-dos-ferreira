@@ -500,10 +500,10 @@
   function carregarFontes() {
     if (!document.fonts || !document.fonts.load) return Promise.resolve();
     var variantes = [
-      '400 12pt "EB Garamond"', 'italic 400 12pt "EB Garamond"',
-      '500 12pt "EB Garamond"', 'italic 500 12pt "EB Garamond"',
-      '600 12pt "EB Garamond"', 'italic 600 12pt "EB Garamond"',
-      '700 12pt "EB Garamond"', '500 8pt "Poppins"', '600 8pt "Poppins"',
+      '400 12pt "Source Sans 3"', 'italic 400 12pt "Source Sans 3"',
+      '600 12pt "Source Sans 3"', 'italic 600 12pt "Source Sans 3"',
+      '700 12pt "Source Sans 3"', '500 12pt "EB Garamond"',
+      '500 8pt "Poppins"', '600 8pt "Poppins"',
       '700 8pt "Poppins"', '400 20pt "Lobster"'
     ];
     var limite = new Promise(function (ok) { setTimeout(ok, 4000); });

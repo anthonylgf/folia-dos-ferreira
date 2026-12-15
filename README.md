@@ -171,6 +171,8 @@ O roteiro também é publicado como livreto em formato A5 (148 × 210 mm, metade
 
 A capa e a contracapa usam uma **recriação vetorial do logotipo** (`_includes/livreto/arte-capa.svg`, gerada por `scripts/gera-arte-capa.py`), com as fontes Lobster e Poppins. Por ser vetorial, a arte sai nítida em qualquer tamanho de impressão. Também há exportações prontas: `assets/images/livreto-capa.png` (capa A5 a 300 dpi) e `assets/images/livreto-logo.png` (logo quadrado, usado como imagem de compartilhamento).
 
+O miolo usa a fonte sem serifa **Source Sans 3**, e a capa mantém a EB Garamond no título.
+
 O texto vem de `_includes/oracoes/roteiro.md`, o mesmo arquivo da página do roteiro. Por isso basta editar esse arquivo para atualizar o site e o livreto. A paginação é feita no navegador por `assets/js/livreto-paginacao.js`: títulos ficam junto do texto, estrofes curtas não são partidas, parágrafos são quebrados sempre no fim de uma linha, o sumário recebe os números de página automaticamente e o total de páginas é completado até um múltiplo de 4.
 
 **Depois de alterar as orações, gere os PDFs de novo** com o servidor local rodando (`bundle exec jekyll serve --port 4010`):
