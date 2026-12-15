@@ -145,6 +145,8 @@ folia-dos-ferreira/
 │   ├── js/livreto-*.js      # Paginação, folheador animado e imposição para impressão
 │   ├── livreto/             # PDFs prontos para impressão (A5 e A4 dobrado)
 │   └── images/              # Imagens e logos do site (inclui a capa do livreto)
+├── scripts/
+│   └── gera-arte-capa.py    # Gera a arte vetorial da capa do livreto
 ├── index.html               # Página inicial
 ├── robots.txt               # Configuração para crawlers (sitemap)
 ├── CNAME                    # Domínio customizado para GitHub Pages
@@ -166,6 +168,8 @@ O roteiro também é publicado como livreto em formato A5 (148 × 210 mm, metade
 - **`/livreto/`**: livreto para folhear na tela, com animação de virar página (duas páginas em telas largas, uma página no celular). Pode ser navegado pelas setas do teclado, por clique, arrastando o dedo ou pelos links do sumário.
 - **`/livreto/imprimir/`**: versão para impressão. `?formato=a5` gera uma página A5 por folha; `?formato=a4` monta a imposição de livreto (duas páginas por folha A4 deitada, na ordem de grampear).
 - **`assets/livreto/*.pdf`**: PDFs prontos (`livreto-oracoes-a5.pdf` e `livreto-oracoes-a4-livreto.pdf`).
+
+A capa e a contracapa usam uma **recriação vetorial do logotipo** (`_includes/livreto/arte-capa.svg`, gerada por `scripts/gera-arte-capa.py`), com as fontes Lobster e Poppins. Por ser vetorial, a arte sai nítida em qualquer tamanho de impressão. Também há exportações prontas: `assets/images/livreto-capa.png` (capa A5 a 300 dpi) e `assets/images/livreto-logo.png` (logo quadrado, usado como imagem de compartilhamento).
 
 O texto vem de `_includes/oracoes/roteiro.md`, o mesmo arquivo da página do roteiro. Por isso basta editar esse arquivo para atualizar o site e o livreto. A paginação é feita no navegador por `assets/js/livreto-paginacao.js`: títulos ficam junto do texto, estrofes curtas não são partidas, parágrafos são quebrados sempre no fim de uma linha, o sumário recebe os números de página automaticamente e o total de páginas é completado até um múltiplo de 4.
 

@@ -252,27 +252,15 @@
   color: #fff;
   /* Gradiente amostrado das bordas da arte (#2851b3 → #152854) para que a
      imagem, que ocupa toda a largura no topo, se funda ao fundo da página */
-  background: linear-gradient(to bottom, #1a3472 0%, #1a3472 70%, #12244c 100%);
+  /* mesmo degradê diagonal da arte original (#2851b3 → #152854) */
+  background: linear-gradient(150deg, #2d58bd 0%, #2448a8 35%, #1b3888 65%, #142a5c 100%);
 }
 
 .capa__arte {
   display: block;
   width: 100%;
   height: auto;
-}
-
-.capa__moldura {
-  position: relative;
-  width: 100%;
-  line-height: 0;
-}
-
-.capa__moldura::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 14%;
-  background: linear-gradient(to bottom, rgba(26, 52, 114, 0) 0%, #1a3472 100%);
+  margin-top: 4mm;
 }
 
 .capa__titulo {

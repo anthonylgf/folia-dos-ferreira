@@ -13,7 +13,7 @@
  *    de cada lado (sem viúvas e órfãs);
  *  - o total de páginas é múltiplo de 4, como exige um livreto grampeado.
  *
- * Uso: Livreto.montar({ capa, site }) -> Promise<{ paginas, total, sumario }>
+ * Uso: Livreto.montar({}) -> Promise<{ paginas, total, sumario }>
  */
 (function (global) {
   "use strict";
@@ -147,16 +147,17 @@
 
   function paginaCapa(opcoes, contracapa) {
     var p = criar("section", "pagina " + (contracapa ? "pagina--contracapa" : "pagina--capa"));
-    var img = criar("img", "capa__arte");
-    img.src = opcoes.capa;
-    img.alt = contracapa ? "" : "Logotipo da Folia dos Ferreira: estrela-guia, três Reis Magos a camelo e os dizeres Desde 1952, Fé & Tradição, Santos Reis";
-    img.decoding = "sync";
-    img.loading = "eager";
-    // a moldura esmaece a base da arte com um degradê sobreposto (sem mask-image,
-    // que o Chrome achata ao gerar PDF e acaba cobrindo o texto abaixo)
-    var moldura = criar("div", "capa__moldura");
-    moldura.appendChild(img);
-    p.appendChild(moldura);
+    // arte vetorial do logotipo (_includes/livreto/arte-capa.svg): nítida em qualquer resolução
+    var arte = document.getElementById("arte-capa").content.firstElementChild.cloneNode(true);
+    arte.classList.add("capa__arte");
+    if (contracapa) {
+      // na contracapa a arte é decorativa; evita ids duplicados do <title>
+      arte.setAttribute("aria-hidden", "true");
+      arte.removeAttribute("aria-labelledby");
+      var titulo = arte.querySelector("title");
+      if (titulo) titulo.remove();
+    }
+    p.appendChild(arte);
 
     if (contracapa) {
       // versos do canto "Minha santa lapinha", rezado nos Benditos para Beijar
@@ -507,7 +508,8 @@
       '400 12pt "EB Garamond"', 'italic 400 12pt "EB Garamond"',
       '500 12pt "EB Garamond"', 'italic 500 12pt "EB Garamond"',
       '600 12pt "EB Garamond"', 'italic 600 12pt "EB Garamond"',
-      '700 12pt "EB Garamond"', '500 8pt "Poppins"', '600 8pt "Poppins"'
+      '700 12pt "EB Garamond"', '500 8pt "Poppins"', '600 8pt "Poppins"',
+      '700 8pt "Poppins"', '400 20pt "Lobster"'
     ];
     var limite = new Promise(function (ok) { setTimeout(ok, 4000); });
     var cargas = Promise.all(variantes.map(function (v) {
@@ -516,20 +518,12 @@
     return Promise.race([cargas, limite]);
   }
 
-  function carregarImagem(src) {
-    return new Promise(function (ok) {
-      var img = new Image();
-      img.onload = img.onerror = function () { ok(); };
-      img.src = src;
-    });
-  }
-
   function montar(opcoes) {
     var modelo = document.getElementById("conteudo-livreto");
     var fonte = document.createElement("div");
     fonte.appendChild(modelo.content.cloneNode(true));
 
-    return Promise.all([carregarFontes(), carregarImagem(opcoes.capa)]).then(function () {
+    return carregarFontes().then(function () {
       var area = criar("div", "livreto-medicao");
       area.setAttribute("aria-hidden", "true");
       document.body.appendChild(area);

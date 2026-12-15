@@ -303,7 +303,7 @@
 
   /* ---------------- Início ---------------- */
 
-  Livreto.montar({ capa: raiz.getAttribute("data-capa") }).then(function (resultado) {
+  Livreto.montar({}).then(function (resultado) {
     paginas = resultado.paginas;
     total = resultado.total;
     var hash = /^#pagina-(\d+)$/.exec(location.hash);

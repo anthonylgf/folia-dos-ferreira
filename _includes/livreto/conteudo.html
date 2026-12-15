@@ -3,6 +3,9 @@
   Fica num <template> (inerte) e é paginado em A5 por assets/js/livreto-paginacao.js.
 {%- endcomment -%}
 {%- capture roteiro -%}{% include oracoes/roteiro.md %}{%- endcapture -%}
+<template id="arte-capa">
+{% include livreto/arte-capa.svg %}
+</template>
 <template id="conteudo-livreto">
 {{ roteiro | markdownify }}
 </template>

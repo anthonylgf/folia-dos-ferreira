@@ -48,7 +48,7 @@
     });
   }
 
-  Livreto.montar({ capa: raiz.getAttribute("data-capa") }).then(function (resultado) {
+  Livreto.montar({}).then(function (resultado) {
     var carregando = document.getElementById("carregando");
     if (carregando) carregando.remove();
 
