@@ -381,17 +381,43 @@ Os três Reis Magos vêm cantando na lapinha de Belém
 Visitar Menino Deus que Nossa Senhora tem (bis).
 
 ## Musica Nossa Senhora
-Dai-nos a bênção, oh Mãe querida.  
-Nossa Senhora Aparecida (bis).  
 
-Sobre esse manto o azul do céu.  
-Guardai-nos sempre no amor de Deus (bis).  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
+
+Sob esse manto do azul do céu  
+Guardai-nos sempre no amor de Deus  
+Sob esse manto do azul do céu  
+Guardai-nos sempre no amor de Deus  
+
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
 
 Eu me consagro ao vosso amor  
-Oh Mãe querida do Salvador (bis).  
+Oh Mãe querida do Salvador  
+Eu me consagro ao vosso amor  
+Oh Mãe querida do Salvador  
 
-Sois nossa vida sois nossa luz.  
-Oh Mãe querida do meu Jesus (bis).  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida. 
+
+Sois nossa vida, sois nossa luz  
+Oh Mãe querida do meu Jesus  
+Sois nossa vida, sois nossa luz  
+Oh Mãe querida do meu Jesus  
+
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
+Dai-nos a bênção, oh Mãe querida  
+Nossa Senhora Aparecida  
 
 ## Bençãos Finais
 
