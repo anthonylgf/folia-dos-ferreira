@@ -53,6 +53,7 @@ Assistimos de vós piedade na última agonia, salve Virgem dolorosa, amparo dos 
 Minha Virgem Santíssima, que vos permitais que viva e não morra em pecado mortais; pecado mortais não é de morrer, e a Virgem Santíssima nós é de valei.
 
 ## Ladainha de Nossa Senhora em Latim
+{: .nova-pagina}
 
 Quire elezone  
 Cristo elezone  
