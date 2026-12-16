@@ -124,7 +124,8 @@ O site estará disponível em: **http://localhost:4000/**
 folia-dos-ferreira/
 ├── _config.yml              # Configuração principal do site
 ├── _data/
-│   └── navigation.yml       # Estrutura de navegação (menus)
+│   ├── navigation.yml       # Estrutura de navegação (menus)
+│   └── livreto.yml          # Versão do livreto (data de publicação)
 ├── _includes/
 │   └── head/
 │       └── custom.html      # Extensões do HEAD (JSON-LD, meta tags SEO)
@@ -173,7 +174,11 @@ A capa e a contracapa usam uma **recriação vetorial do logotipo** (`_includes/
 
 O miolo usa a fonte sem serifa **Source Sans 3**, e a capa mantém a EB Garamond no título.
 
-O texto vem de `_includes/oracoes/roteiro.md`, o mesmo arquivo da página do roteiro. Por isso basta editar esse arquivo para atualizar o site e o livreto. A paginação é feita no navegador por `assets/js/livreto-paginacao.js`: títulos ficam junto do texto, estrofes curtas não são partidas, parágrafos são quebrados sempre no fim de uma linha, vinhetas (`---`) não ficam soltas no pé da página, o sumário recebe os números de página automaticamente e o total de páginas é completado até um múltiplo de 4.
+O texto vem de `_includes/oracoes/roteiro.md`, o mesmo arquivo da página do roteiro. Por isso basta editar esse arquivo para atualizar o site e o livreto. A paginação é feita no navegador por `assets/js/livreto-paginacao.js`: títulos ficam junto do texto, estrofes curtas não são partidas, parágrafos são quebrados sempre no fim de uma linha, vinhetas (`---`) não ficam soltas no pé da página, o sumário lista só os títulos principais (sem os subtítulos) e recebe os números de página automaticamente, e o total de páginas é completado até um múltiplo de 4.
+
+Para que um título comece no topo de uma página nova do livreto, coloque `{: .nova-pagina}` na linha logo abaixo dele em `roteiro.md` (como na Ladainha de Nossa Senhora em Latim). A marcação não aparece na página do roteiro, só muda a paginação do livreto.
+
+A contracapa mostra a **versão do livreto**, que é a data de publicação definida em `_data/livreto.yml` (a primeira versão é de 16/12/2026). Ao publicar uma nova versão, atualize essa data.
 
 **Depois de alterar as orações, gere o PDF de novo** com o servidor local rodando (`bundle exec jekyll serve --port 4010`):
 

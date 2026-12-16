@@ -23,6 +23,8 @@
   "bookFormat": "https://schema.org/EBook",
   "url": "{{ page.url | absolute_url }}",
   "image": "{{ '/assets/images/livreto-logo.png' | absolute_url }}",
+  "version": "{{ site.data.livreto.versao | date: '%Y-%m-%d' }}",
+  "datePublished": "{{ site.data.livreto.versao | date: '%Y-%m-%d' }}",
   "author": { "@type": "Organization", "name": "Folia de Reis dos Ferreira", "url": "{{ '/' | absolute_url }}" }
 }
 </script>

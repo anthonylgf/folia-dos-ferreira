@@ -58,7 +58,7 @@
 
   /*
    * Converte o HTML do markdown em blocos de livro:
-   *  h2/h3         -> títulos
+   *  h2/h3         -> títulos (com a classe "nova-pagina", começam numa página nova)
    *  <hr>          -> vinheta ornamental
    *  "(...)" em itálico -> rubrica (instrução litúrgica)
    *  texto com <br> ou " / " -> estrofe (um verso por linha)
@@ -72,7 +72,11 @@
       if (tag === "h2" || tag === "h3") {
         var t = criar(tag, null, no.innerHTML);
         t.id = no.id;
-        blocos.push({ tipo: "titulo", nivel: tag === "h2" ? 2 : 3, el: t, texto: no.textContent.trim() });
+        blocos.push({
+          tipo: "titulo", nivel: tag === "h2" ? 2 : 3, el: t, texto: no.textContent.trim(),
+          // {: .nova-pagina} no markdown: o título começa numa página nova
+          novaPagina: no.classList.contains("nova-pagina")
+        });
         return;
       }
 
@@ -161,6 +165,15 @@
 
     if (contracapa) {
       p.appendChild(criar("p", "capa__rodape", "foliadereisdosferreiras.com.br"));
+      // versão do livreto = data de publicação (_data/livreto.yml)
+      var dados = document.getElementById("conteudo-livreto").dataset;
+      if (dados.versao) {
+        var versao = criar("p", "capa__versao", "Versão de ");
+        var data = criar("time", "", dados.versao);
+        data.setAttribute("datetime", dados.versaoIso);
+        versao.appendChild(data);
+        p.appendChild(versao);
+      }
     } else {
       p.appendChild(criar("h1", "capa__titulo", "Roteiro de Orações"));
       p.appendChild(criar("p", "capa__subtitulo", "Orações · Ladainhas · Benditos"));
@@ -239,7 +252,7 @@
       return ok;
     }
 
-    if (!this.atual.vazia && !cabemTodos()) this.novaPagina();
+    if (!this.atual.vazia && (titulos[0].novaPagina || !cabemTodos())) this.novaPagina();
 
     titulos.forEach(function (t) {
       if (t.nivel === 2) {
@@ -454,9 +467,10 @@
 
   /* ---------------- Sumário ---------------- */
 
+  // o sumário lista só os títulos principais (h2), sem os subtítulos (h3)
   function itensSumario(blocos) {
     return blocos
-      .filter(function (b) { return b.tipo === "titulo"; })
+      .filter(function (b) { return b.tipo === "titulo" && b.nivel === 2; })
       .map(function (b) { return { titulo: b, nivel: b.nivel, texto: b.texto, id: b.el.id }; });
   }
 
@@ -473,7 +487,7 @@
     p.corpo.appendChild(lista);
 
     itens.forEach(function (item) {
-      var li = criar("li", "sumario__item" + (item.nivel === 3 ? " sumario__item--sub" : ""));
+      var li = criar("li", "sumario__item");
       var a = criar("a");
       a.href = "#" + item.id;
       a.setAttribute("data-destino", item.id);

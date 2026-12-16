@@ -2,7 +2,7 @@
 title: "Roteiro Completo - Orações/Ladainhas/Benditos"
 permalink: /oracoes/roteiro-completo-oracao
 excerpt: "Roteiro completo da reza da Folia de Reis dos Ferreira - benditos, ladainha, credo e orações rezados do início ao fim da cerimônia"
-last_modified_at: 2026-08-16T12:00:00-03:00
+last_modified_at: 2026-12-16T17:00:00-03:00
 author_profile: false
 sidebar:
   title: "Conteúdos"
