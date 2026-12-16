@@ -386,11 +386,6 @@
   text-decoration: none;
 }
 
-.sumario__item--sub a {
-  padding-left: 6mm;
-  font-size: 10.5pt;
-}
-
 .sumario__texto {
   flex: 0 1 auto;
 }
@@ -945,4 +940,14 @@
 
 .pagina--contracapa .capa__rodape {
   margin-top: auto;
+  margin-bottom: 3mm;
+}
+
+/* Versão do livreto (data de publicação), abaixo do endereço do site */
+.capa__versao {
+  margin: 0 0 14mm;
+  font-family: var(--fonte-rotulo);
+  font-size: 7pt;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.82);
 }

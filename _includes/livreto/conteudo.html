@@ -6,7 +6,7 @@
 <template id="arte-capa">
 {% include livreto/arte-capa.svg %}
 </template>
-<template id="conteudo-livreto">
+<template id="conteudo-livreto" data-versao="{{ site.data.livreto.versao | date: '%d/%m/%Y' }}" data-versao-iso="{{ site.data.livreto.versao | date: '%Y-%m-%d' }}">
 {{ roteiro | markdownify }}
 </template>
 <noscript>
