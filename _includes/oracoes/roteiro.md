@@ -131,8 +131,8 @@ Rege sacratíssimo meu rosário
 Rege na imaculada conceicione  
 Rege na paz
 
-Senhor(a)... Socorrei aos pecadores, essa voz em seu louvores, mizererenobre.  
-Senhor(a)... recebeis com alegria essa voz em seu louvores, mizererenobre.  
+Senhor(a)... Socorrei aos pecadores, essa voz em seu louvores, ora pro nobis.  
+Senhor(a)... recebeis com alegria essa voz em seu louvores, ora pro nobis.  
 Agui no deus que tou em pecado do mundo, que tou em pecado do mundo, paz de nos dominé.  
 Agui no deus que tou em pecado do mundo, que tou em ado do mundoau de nos dominé.  
 Agui no deus que tou em pecado do mundo, que tou em ado do mundo, mizererenobre.
@@ -234,12 +234,76 @@ Amém.
 
 **Oremos:** Infundi, Senhor, em vossa graça, a vossa alma, porque nós conhecemos, pela anunciação dos anjos, a encarnação de Jesus Cristo vosso filho, cheguemos, por sua paixão, morte e cruz, à glória da ressurreição. Pelo mesmo Cristo, Senhor nosso, amém. Amém, Jesus, rogai por nós, nosso Senhor (três Reis Magos), para que sejamos dignos das promessas de Cristo.
 
-## Oferecimento da reza
+## Oferecimentos da Reza
+
 Oferecemos um Pai-Nosso, uma Ave-Maria, Salve-Rainha e essa ladainha, que foram rezadas hoje neste dia, acompanhadas com todas as orações que rezamos neste momento, em louvor ao Sacratíssimo Menino Jesus, aos Senhores Três Reis Magos, a São José e Santa Maria, que é a nossa Família de Nazaré; intenção do dono desta promessa, conforme vós prometeu, e também foliões, folionas e todos seus devotos. A ti vos entrego de coração todos esses pedidos de oração e fé. Quero que receba essa ladainha com muito amor, porque somos devotos do nosso Menino Jesus, nosso Salvador.
+
+---
+
+Ofereço mais um Pai Nosso com Ave Maria, pela intenção das almas benditas do fogo do Purgatório, intenção de todas almas das nossas famílias , dos foliões e por aquelas que ninguém nunca rezaram por elas, que Deus dê a elas , um descanso eterno.  
+
+*(Oferecimento de Pai Nosso e Ave Maria espontâneo)*
+
+---
 
 Pedimos a Deus que ampare o dono desta promessa, acolha debaixo da sua proteção divina e livre de todos os perigos.
 
-*(Bendito para beijar)*
+## Bendito de São José
+
+São José que caminhou / junto à Virgem Maria / tanto ele caminhava de noite / como caminhava ao dia (bis)
+
+Quando chegou em Belém / todo mundo dormia / abre as portas, meu povo / pra entrar a Virgem Maria (bis)
+
+São José de porta em porta / andava e não achou / chegou numa manjedoura / Maria se agasalhou (bis)
+
+São José foi buscar luz / que no mundo não havia / bendito louvado seja / Deus Menino já nascia (bis)
+
+Galo cantou meia-noite / dizendo Cristo nasceu / o boi perguntou a onde / o carneiro disse: em Belém (bis)
+
+Não nasceu em cama de ouro / nem em cama de cortina / nasceu numa manjedoura / onde o boi bento comia (bis)
+
+Os anjos desceu do céu / pra visitar Maria / Maria rezava a noite / os anjos pro céu subia (bis)
+
+Ofereço este bendito / pro Senhor que está na cruz / intenção de São José / para sempre amém, Jesus (bis)
+
+---
+
+Ó Maria Virgem Pura  
+Vós é a mãe da misericórdia  
+Para que nós pedimos todos  
+Senhor Deus misericórdia
+
+Pela  vossa 5 chagas  
+Pro Vosso Divino amor  
+Por Maria Virgem Pura  
+Dai-nos o perdão Senhor
+
+Ofereço este bendito  
+Pro Senhor que está na cruz  
+Ó Maria  Virgem Pura  
+Para sempre amém Jesus
+
+## Bendito de Pedir Senhor Deus
+
+Ó Maria Virgem Pura  
+Senhora da Soledade  
+Quero alcançar de Jesus  
+Ser feliz na eternidade  
+
+Vosso filho na lapinha  
+Os anjos vem adorar  
+Foi cravado numa cruz  
+Bom Jesus crucificado  
+
+Qual é a mãe que não chora  
+Que não tem amor e compaixão  
+De ver a mãe de Jesus  
+Sem achar consolação  
+
+Minha mãe tão amorosa  
+Que sofreu penas e dor  
+Foi sem culpa foi sem mancha  
+Que direi nós pecador
 
 ## Bendito Louvado Seja
 
@@ -286,31 +350,74 @@ Meu Jesus crucificado, filha da Virgem Maria, vós permitais que esta noite nós
 
 Ave Maria, cheia de graça, o Senhor é convosco, bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém, Jesus, Maria, José. Glória seja ao Pai, glória seja o Filho, glória Espírito Santo, seu amor também, que Ele é um só Deus em pessoas três, agora e sempre e sem fim, amém. Amém, amém, Jesus, por nós.
 
-## Sinal da Cruz
+## Benditos para Beijar
 
-Pelo sinal da santa cruz...  
-Louvado seja Nosso Senhor Jesus Cristo,  
-E para sempre seja louvada Nossa Mãe Maria Santíssima.
+### Canto 1
+Bendito é louvado seja (bis).  
+Ô Menino Jesus é nascido (bis).  
+No ventre da Virgem Maria (bis).  
+Nove meses Ele andava escondido (bis).
+
+### Canto 2
+Minha santa lapinha coroada de flor (bis).  
+Até pro ano se vivo eu for (bis).  
+Meu menino Deus, meu Senhor São José (bis).  
+Até pro ano se Deus quiser (bis).
+
+### Canto 3
+Eu já chamei, torno chamar (bis).  
+Os filhos de Deus, para vir beijar, primeiro beija os santos, depois o altar (bis).
+
+### Canto 4
+Andorinha do deserto, saia à fora e venha ver  
+A riqueza da lapinha onde Cristo veio nascer.  
+Os três Reis Magos vêm cantando na lapinha de Belém  
+Visitar Menino Deus que Nossa Senhora tem (bis).
+
+## Musica Nossa Senhora
+Dai-nos a bênção, oh Mãe querida.  
+Nossa Senhora Aparecida (bis).  
+
+Sobre esse manto o azul do céu.  
+Guardai-nos sempre no amor de Deus (bis).  
+
+Eu me consagro ao vosso amor  
+Oh Mãe querida do Salvador (bis).  
+
+Sois nossa vida sois nossa luz.  
+Oh Mãe querida do meu Jesus (bis).  
+
+## Bençãos Finais
+
+### Benção Final 1
+**Dirigente**: O senhor esteja convosco.  
+**Todos**: Ele está no meio de nós.  
+**Dirigente**: A nossa proteção está no nome do Senhor.  
+**Todos**: Que fez o céu e a terra.  
+**Dirigente**: A benção de Deus todo poderoso.  
+**Todos**: Porque ele é Pai, é Filho e Espirito Santo.  
+**Todos**: Amém!  
+
+### Benção Final 2
+Pelo sinal da santa cruz, livre-nos Deus nosso senhor dos nossos inimigos.  
+Em nome do Pai, do Filho e do Espirito Santo.  
+Amém.  
+
+### Benção Final 3
+**Dirigente**: Louvado seja Nosso Senhor Jesus Cristo.  
+**Todos**: Para que sejamos dignos das promessas de Jesus Cristo  
+**Todos**: Amém  
+
+### Benção Final 4
+**Dirigente**: Louvado seja nosso Senhor Jesus Cristo.  
+**Todos**: E para sempre seja louvada Nossa Mãe Maria Santíssima  
+**Todos**: Amém  
 
 ## Os Vivas
 
-### Bendito de São José
+*Viva (Nome do Santo)....*
 
-São José que caminhou / junto à Virgem Maria / tanto ele caminhava de noite / como caminhava ao dia (bis)
-
-Quando chegou em Belém / todo mundo dormia / abre as portas, meu povo / pra entrar a Virgem Maria (bis)
-
-São José de porta em porta / andava e não achou / chegou numa manjedoura / Maria se agasalhou (bis)
-
-São José foi buscar luz / que no mundo não havia / bendito louvado seja / Deus Menino já nascia (bis)
-
-Galo cantou meia-noite / dizendo Cristo nasceu / o boi perguntou a onde / o carneiro disse: em Belém (bis)
-
-Não nasceu em cama de ouro / nem em cama de cortina / nasceu numa manjedoura / onde o boi bento comia (bis)
-
-Os anjos desceu do céu / pra visitar Maria / Maria rezava a noite / os anjos pro céu subia (bis)
-
-Ofereço este bendito / pro Senhor que está na cruz / intenção de São José / para sempre amém, Jesus (bis)
+## Cantos Opcionais
 
 ### Bendito de São João
 
@@ -330,29 +437,6 @@ Ajoelha, pecador / aos pés de São João Batista / mensageiro ele é de Deus / 
 
 Ofereço este bendito / para o Senhor que está na cruz / intenção de João Batista / para sempre amém, Jesus (bis)
 
-### Benditos para Beijar
-
-Bendito é louvado seja (bis).  
-Ô Menino Jesus é nascido (bis).  
-No ventre da Virgem Maria (bis).  
-Nove meses Ele andava escondido (bis).
-
-**Canto**  
-Minha santa lapinha coroada de flor (bis).  
-Até pro ano se vivo eu for (bis).  
-Meu menino Deus, meu Senhor São José (bis).  
-Até pro ano se Deus quiser (bis).
-
-**Canto**  
-Eu já chamei, torno chamar (bis).  
-Os filhos de Deus, para vir beijar, primeiro beija os santos, depois o altar (bis).
-
-**Canto**  
-Andorinha do deserto, saia à fora e venha ver  
-A riqueza da lapinha onde Cristo veio nascer.  
-Os três Reis Magos vêm cantando na lapinha de Belém  
-Visitar Menino Deus que Nossa Senhora tem (bis).
-
 ### Bendito de Nossa Senhora
 
 Graças vós damos, Senhora, Virgem por Deus escolhida para a Mãe do Redentor, ô Senhora Aparecida (bis).
@@ -364,3 +448,36 @@ Com a rosa entre os espinhos, de graças enriquecida, sempre foi pura e sem manc
 Quem quiser ser feliz, nesta e na outra vida, devemos ser devotos da Senhora Aparecida (bis).
 
 Ofereço este bendito pra Senhora Aparecida, que abençoe aqui teus filhos, Virgem Mãe Aparecida (bis).
+
+### Meu Divino São José
+
+Meu Divino São José  
+Aqui estou em vossos pés (bis)  
+Mandará um bom inverno  
+Ó meu Jesus de Nazaré  
+
+Meu Divino São José  
+Pra cruz que vós tem nas mãos  
+Nem de fome e nem de sede  
+Não matais seus filhos não  
+
+Meu Divino São José  
+Pelo o trono que vós está  
+Olhais  pelos os pecadores  
+E não deixais o mundo acabar  
+
+Quem tiver suas devoções  
+Se apegue com São José  
+Ele é um santo milagroso  
+Ele é de muita fé  
+
+Faças suas devoções  
+Contrito no coração  
+Já breve nós é de ver  
+A chuva de Deus no chão  
+Amém  
+
+Ofereço este bendito  
+Meu divino São José  
+Vós mandai chuva com bonança  
+Ó meu Jesus de Nazaré  

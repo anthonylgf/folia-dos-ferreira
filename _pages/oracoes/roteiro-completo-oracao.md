@@ -9,6 +9,6 @@ sidebar:
   nav: docs
 ---
 
-> Prefere ler como um livro? Abra o [livreto de orações]({{ "/livreto/" | relative_url }}) ou baixe a [versão para impressão em A5]({{ "/assets/livreto/livreto-oracoes-a5.pdf" | relative_url }}).
+> Prefere ler como um livro? Abra o [livreto de orações]({{ "/livreto/" | relative_url }}) ou baixe a [versão para impressão em A4 dobrado]({{ "/assets/livreto/livreto-oracoes-a4-livreto.pdf" | relative_url }}).
 
 {% include oracoes/roteiro.md %}
