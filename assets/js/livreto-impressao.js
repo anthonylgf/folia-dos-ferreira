@@ -1,30 +1,15 @@
 /*
  * Livreto de Orações — versão para impressão.
  *
- * ?formato=a5 (padrão): uma página A5 por folha, na ordem de leitura.
- *   Ideal para gráficas (que fazem a imposição) ou para gerar o PDF A5.
- * ?formato=a4: imposição de livreto — duas páginas A5 lado a lado em A4
- *   deitado, já na ordem de grampear. Imprima frente e verso virando pela
- *   borda curta, dobre ao meio e grampeie.
+ * Imposição de livreto: duas páginas A5 lado a lado em cada face de uma
+ * folha A4 deitada, já na ordem de grampear. Imprima frente e verso virando
+ * pela borda curta, dobre ao meio e grampeie.
  */
 (function () {
   "use strict";
 
   var raiz = document.getElementById("livreto");
   var area = document.getElementById("paginas");
-  var regraPagina = document.getElementById("regra-pagina");
-  var parametros = new URLSearchParams(location.search);
-  var formato = parametros.get("formato") === "a4" ? "a4" : "a5";
-
-  document.querySelectorAll("[data-formato]").forEach(function (el) {
-    var ativo = el.getAttribute("data-formato") === formato;
-    el.classList.toggle("botao--primario", ativo);
-    if (ativo) el.setAttribute("aria-current", "page");
-  });
-
-  regraPagina.textContent = formato === "a4"
-    ? "@page { size: 297mm 210mm; margin: 0; }"
-    : "@page { size: 148mm 210mm; margin: 0; }";
 
   /* Ordem de imposição para livreto grampeado (total múltiplo de 4):
      folha s, frente: [n - 2s, 2s + 1]; verso: [2s + 2, n - 2s - 1] */
@@ -52,14 +37,10 @@
     var carregando = document.getElementById("carregando");
     if (carregando) carregando.remove();
 
-    if (formato === "a4") {
-      impor(resultado.paginas).forEach(function (par) {
-        area.appendChild(par[0]);
-        area.appendChild(par[1]);
-      });
-    } else {
-      resultado.paginas.forEach(function (p) { area.appendChild(p); });
-    }
+    impor(resultado.paginas).forEach(function (par) {
+      area.appendChild(par[0]);
+      area.appendChild(par[1]);
+    });
 
     // links do sumário apontam para a página (funcionam também no PDF)
     resultado.sumario.forEach(function (item) {
@@ -68,6 +49,7 @@
 
     raiz.removeAttribute("aria-busy");
     document.getElementById("total-paginas").textContent = String(resultado.total);
+    document.getElementById("total-folhas").textContent = String(resultado.total / 4);
     // sinal usado pela geração automática do PDF
     document.documentElement.setAttribute("data-livreto-pronto", "true");
   });

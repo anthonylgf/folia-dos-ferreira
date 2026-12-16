@@ -866,7 +866,6 @@
     padding: 0;
   }
 
-  .impressao__paginas .pagina,
   .folha-a4 {
     box-shadow: none;
     margin: 0;
@@ -874,7 +873,6 @@
     page-break-after: always;
   }
 
-  .impressao__paginas > .pagina:last-of-type,
   .impressao__paginas > .folha-a4:last-of-type {
     break-after: auto;
     page-break-after: auto;
@@ -910,20 +908,29 @@
   outline-offset: 2px;
 }
 
-/* Pré-visualização da impressão em telas estreitas: reduz as páginas para caber */
-@media screen and (max-width: 640px) {
+/* Pré-visualização da impressão: reduz as folhas A4 (297 mm ≈ 1123 px)
+   para caberem na largura da tela, sem rolagem horizontal */
+@media screen and (max-width: 1180px) {
   .impressao__paginas {
-    zoom: 0.6;
+    zoom: 0.8;
   }
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 940px) {
   .impressao__paginas {
     zoom: 0.55;
   }
+}
 
-  .impressao__paginas .folha-a4 {
-    zoom: 0.55;
+@media screen and (max-width: 660px) {
+  .impressao__paginas {
+    zoom: 0.4;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .impressao__paginas {
+    zoom: 0.3;
   }
 }
 

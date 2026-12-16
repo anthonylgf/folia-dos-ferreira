@@ -143,7 +143,7 @@ folia-dos-ferreira/
 ├── assets/
 │   ├── css/livreto.css      # Diagramação A5, folheador e impressão do livreto
 │   ├── js/livreto-*.js      # Paginação, folheador animado e imposição para impressão
-│   ├── livreto/             # PDFs prontos para impressão (A5 e A4 dobrado)
+│   ├── livreto/             # PDF pronto para impressão (A4 dobrado)
 │   └── images/              # Imagens e logos do site (inclui a capa do livreto)
 ├── scripts/
 │   └── gera-arte-capa.py    # Gera a arte vetorial da capa do livreto
@@ -166,23 +166,21 @@ A Salve Rainha inclui o trecho “e depois deste desterro” e o Oremos. A ladai
 O roteiro também é publicado como livreto em formato A5 (148 × 210 mm, metade de uma folha A4):
 
 - **`/livreto/`**: livreto para folhear na tela, com animação de virar página (duas páginas em telas largas, uma página no celular). Pode ser navegado pelas setas do teclado, por clique, arrastando o dedo ou pelos links do sumário.
-- **`/livreto/imprimir/`**: versão para impressão. `?formato=a5` gera uma página A5 por folha; `?formato=a4` monta a imposição de livreto (duas páginas por folha A4 deitada, na ordem de grampear).
-- **`assets/livreto/*.pdf`**: PDFs prontos (`livreto-oracoes-a5.pdf` e `livreto-oracoes-a4-livreto.pdf`).
+- **`/livreto/imprimir/`**: versão para impressão em A4 dobrado: as páginas A5 são impostas duas a duas em folhas A4 deitadas, já na ordem de grampear.
+- **`assets/livreto/livreto-oracoes-a4-livreto.pdf`**: PDF pronto para imprimir em A4, dobrar e grampear.
 
 A capa e a contracapa usam uma **recriação vetorial do logotipo** (`_includes/livreto/arte-capa.svg`, gerada por `scripts/gera-arte-capa.py`), com as fontes Lobster e Poppins. Por ser vetorial, a arte sai nítida em qualquer tamanho de impressão. Também há exportações prontas: `assets/images/livreto-capa.png` (capa A5 a 300 dpi) e `assets/images/livreto-logo.png` (logo quadrado, usado como imagem de compartilhamento).
 
 O miolo usa a fonte sem serifa **Source Sans 3**, e a capa mantém a EB Garamond no título.
 
-O texto vem de `_includes/oracoes/roteiro.md`, o mesmo arquivo da página do roteiro. Por isso basta editar esse arquivo para atualizar o site e o livreto. A paginação é feita no navegador por `assets/js/livreto-paginacao.js`: títulos ficam junto do texto, estrofes curtas não são partidas, parágrafos são quebrados sempre no fim de uma linha, o sumário recebe os números de página automaticamente e o total de páginas é completado até um múltiplo de 4.
+O texto vem de `_includes/oracoes/roteiro.md`, o mesmo arquivo da página do roteiro. Por isso basta editar esse arquivo para atualizar o site e o livreto. A paginação é feita no navegador por `assets/js/livreto-paginacao.js`: títulos ficam junto do texto, estrofes curtas não são partidas, parágrafos são quebrados sempre no fim de uma linha, vinhetas (`---`) não ficam soltas no pé da página, o sumário recebe os números de página automaticamente e o total de páginas é completado até um múltiplo de 4.
 
-**Depois de alterar as orações, gere os PDFs de novo** com o servidor local rodando (`bundle exec jekyll serve --port 4010`):
+**Depois de alterar as orações, gere o PDF de novo** com o servidor local rodando (`bundle exec jekyll serve --port 4010`):
 
 ```bash
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 "$CHROME" --headless=new --no-pdf-header-footer --virtual-time-budget=20000 \
-  --print-to-pdf=assets/livreto/livreto-oracoes-a5.pdf "http://localhost:4010/livreto/imprimir/?formato=a5"
-"$CHROME" --headless=new --no-pdf-header-footer --virtual-time-budget=20000 \
-  --print-to-pdf=assets/livreto/livreto-oracoes-a4-livreto.pdf "http://localhost:4010/livreto/imprimir/?formato=a4"
+  --print-to-pdf=assets/livreto/livreto-oracoes-a4-livreto.pdf "http://localhost:4010/livreto/imprimir/"
 ```
 
 Para imprimir o PDF A4 em casa, use frente e verso virando pela borda curta, em escala 100%; depois dobre as folhas ao meio e grampeie na dobra.

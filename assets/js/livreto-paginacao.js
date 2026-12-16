@@ -199,6 +199,11 @@
   }
 
   Paginador.prototype.novaPagina = function () {
+    // vinheta no pé da página não separa nada: a quebra de página já separa
+    var anterior = this.atual && this.atual.corpo.lastElementChild;
+    if (anterior && anterior.classList.contains("vinheta")) {
+      this.atual.corpo.removeChild(anterior);
+    }
     var p = paginaConteudo();
     p.secao = this.secao;
     this.area.appendChild(p.el);
