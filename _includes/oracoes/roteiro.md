@@ -131,8 +131,8 @@ Rege sacratíssimo meu rosário
 Rege na imaculada conceicione  
 Rege na paz
 
-Senhor(a)... Socorrei aos pecadores, essa voz em seu louvores, ora pro nobis.  
-Senhor(a)... recebeis com alegria essa voz em seu louvores, ora pro nobis.  
+Senhor(a)... Socorrei aos pecadores, essa vai em seu louvor, ora pro nobis.  
+Senhor(a)... recebeis com alegria essa vai em seu louvor, ora pro nobis.  
 Agui no deus que tou em pecado do mundo, que tou em pecado do mundo, paz de nos dominé.  
 Agui no deus que tou em pecado do mundo, que tou em ado do mundoau de nos dominé.  
 Agui no deus que tou em pecado do mundo, que tou em ado do mundo, mizererenobre.
@@ -248,6 +248,14 @@ Ofereço mais um Pai Nosso com Ave Maria, pela intenção das almas benditas do 
 
 Pedimos a Deus que ampare o dono desta promessa, acolha debaixo da sua proteção divina e livre de todos os perigos.
 
+---
+
+**Oremos**: Oh Deus todo poderoso, imploramos com fé, por está casa, por seus ocupantes e bens, para que o Senhor os abençoe e santifique, enriquecendo - as por sua bondade de todas as maneiras possíveis.  
+Derrama sobre eles e sobre nós Senhor, o orvalho do Céu em boas medidas. Bem como uma abundância de bens terrenos necessários.  
+Escute com misericórdia nossas orações e permita que nossos desejos sejam realizados em nossas humildes visitas.  
+Por favor,de boa vontade, abençoou a casa de   Abraão, Isaac e Jacó. Os Três Reis Magos visitou o menino Jesus pelo poder do nome de Jesus.  
+Amém
+
 ## Bendito de São José
 
 São José que caminhou / junto à Virgem Maria / tanto ele caminhava de noite / como caminhava ao dia (bis)
@@ -266,26 +274,9 @@ Os anjos desceu do céu / pra visitar Maria / Maria rezava a noite / os anjos pr
 
 Ofereço este bendito / pro Senhor que está na cruz / intenção de São José / para sempre amém, Jesus (bis)
 
----
-
-Ó Maria Virgem Pura  
-Vós é a mãe da misericórdia  
-Para que nós pedimos todos  
-Senhor Deus misericórdia
-
-Pela  vossa 5 chagas  
-Pro Vosso Divino amor  
-Por Maria Virgem Pura  
-Dai-nos o perdão Senhor
-
-Ofereço este bendito  
-Pro Senhor que está na cruz  
-Ó Maria  Virgem Pura  
-Para sempre amém Jesus
-
 ## Bendito de Pedir Senhor Deus
 
-Ó Maria Virgem Pura  
+Ó Maria Virgem pura  
 Senhora da Soledade  
 Quero alcançar de Jesus  
 Ser feliz na eternidade  
@@ -301,9 +292,24 @@ De ver a mãe de Jesus
 Sem achar consolação  
 
 Minha mãe tão amorosa  
-Que sofreu penas e dor  
+Que sofreu pena e dor  
 Foi sem culpa foi sem mancha  
-Que direi nós pecador
+Que direi nós pecador  
+
+Ó Maria Virgem pura  
+Vós é a mãe da misericórdia  
+Para que pedimos todos  
+Senhor Deus misericórdia  
+
+Pela Vossa cinco chagas  
+Por Vosso Divino amor  
+Por Maria Virgem pura  
+Dar-nos perdão  Senhor  
+
+Ofereço esse bendito  
+Pra o Senhor que está na cruz  
+Ó Maria Virgem pura  
+Para sempre amém Jesus  
 
 ## Bendito Louvado Seja
 
